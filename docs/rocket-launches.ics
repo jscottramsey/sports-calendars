@@ -1,0 +1,194 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//personal-sports-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rocket Launches
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT4H
+X-PUBLISHED-TTL:PT4H
+BEGIN:VEVENT
+UID:ll2-987c220c-0e1f-41ed-95b4-5980efa8e907@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261216T031500Z
+DTEND:20261216T034500Z
+SUMMARY:🚀 Kinetica 1 | Unknown Payload
+LOCATION:Yellow Sea (launch location 6)\, Haiyang Oriental Spaceport
+DESCRIPTION:Status: Go for Launch\nProvider: CAS Space\nMission type: Unkno
+ wn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261216T173000Z
+DTEND:20261216T180000Z
+SUMMARY:🚀 HASTE | Blizzard
+LOCATION:Rocket Lab Launch Complex 2 (Launch Area 0 C)\, Wallops Flight Fac
+ ility\, Virginia\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Gove
+ rnment/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261217T022100Z
+DTEND:20261217T025100Z
+SUMMARY:🚀 Falcon 9 Block 5 | USSF-491
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Governme
+ nt/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261218T003600Z
+DTEND:20261218T010600Z
+SUMMARY:🚀 Ariane 62 | Metop-SG B1
+LOCATION:Ariane Launch Area 4\, Guiana Space Centre\, French Guiana
+DESCRIPTION:Status: Go for Launch\nProvider: Arianespace\nMission type: Ear
+ th Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-71b49ac5-941f-4804-9943-e9346877914a@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261218T171000Z
+DTEND:20261218T174000Z
+SUMMARY:🚀 Long March 6A | Unknown Payload
+LOCATION:Launch Complex 9A\, Taiyuan Satellite Launch Center\, People's Rep
+ ublic of China
+DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
+ chnology Corporation\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261219T085300Z
+DTEND:20261219T092300Z
+SUMMARY:🚀 Falcon 9 Block 5 | Amazon Leo (LF-04)
+LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261219T163500Z
+DTEND:20261219T170500Z
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261220T210000Z
+DTEND:20261220T213000Z
+SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
+LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261220T230000Z
+DTEND:20261220T233000Z
+SUMMARY:🚀 Long March 8A | SatNet LEO Group TBD?
+LOCATION:Commercial LC-1\, Wenchang Space Launch Site\, People's Republic o
+ f China
+DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
+ Technology Corporation\nMission type: Communications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261221T014500Z
+DTEND:20261221T021500Z
+SUMMARY:🚀 Electron | LOXSAT 1
+LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
+ Zealand
+DESCRIPTION:Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Te
+ chnology
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261222T201600Z
+DTEND:20261222T204600Z
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-19
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20261223T094425Z
+DTEND:20261223T101425Z
+SUMMARY:🚀 Vega-C | IRIDE 1
+LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
+DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
+ h Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20270110T230000Z
+DTEND:20270110T233000Z
+SUMMARY:🚀 H3-30 | IGS Optical Time Diversification 1
+LOCATION:Yoshinobu Launch Complex LP-2\, Tanegashima Space Center\, Japan
+DESCRIPTION:Status: Go for Launch\nProvider: Mitsubishi Heavy Industries\nM
+ ission type: Government/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20270122T060000Z
+DTEND:20270122T063000Z
+SUMMARY:🚀 KAIROS | JSDF SDA Demonstration satellite
+LOCATION:Space One Launch Pad\, Spaceport Kii\, Japan
+DESCRIPTION:Status: Go for Launch\nProvider: Space One\nMission type: Space
+  Situational Awareness
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-cb0c27fd-496c-4f74-aa04-9c0e5af33e3c@rocket-launches
+DTSTAMP:20261216T024904Z
+SEQUENCE:0
+DTSTART:20270201T033000Z
+DTEND:20270201T040000Z
+SUMMARY:🚀 Epsilon S | Demo Flight
+LOCATION:Mu Center\, Uchinoura Space Center\, Japan
+DESCRIPTION:Status: Go for Launch\nProvider: Japan Aerospace Exploration Ag
+ ency\nMission type: Test Flight
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
