@@ -36,6 +36,7 @@ CENTRAL = ZoneInfo("America/Chicago")
 UA = "Mozilla/5.0 (compatible; personal-sports-calendar/1.0)"
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/"
 RAZORBACKS = "https://arkansasrazorbacks.com/sports/{code}/schedule"
+PAGES_HOST = "jscottramsey.github.io/sports-calendars"
 LL2 = "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&mode=list&format=json"
 
 # slug, calendar name, kind, config
@@ -513,7 +514,8 @@ def main() -> int:
     (out / "status.json").write_text(json.dumps(dict(generated=now.isoformat(timespec="seconds"), feeds=status),
                                                 ensure_ascii=False, indent=1), encoding="utf-8")
     rows = "".join(
-        f"<tr><td>{html.escape(s.get('name', k))}</td><td><a href='{k}.ics'>{k}.ics</a></td>"
+        f"<tr><td>{html.escape(s.get('name', k))}</td><td><a href='{k}.ics'>{k}.ics</a> · "
+        f"<a href='https://calendar.google.com/calendar/r?cid=webcal://{PAGES_HOST}/{k}.ics'>add to Google</a></td>"
         f"<td>{'ok' if s.get('ok') else 'ERROR: ' + html.escape(s.get('error', ''))}</td>"
         f"<td>{s.get('upcoming', '')}</td></tr>" for k, s in status.items())
     recent = "".join(
