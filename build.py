@@ -24,6 +24,8 @@ import html
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -73,8 +75,19 @@ def fetch(url: str) -> str:
             raise FileNotFoundError(f"no fixture for {url} ({name})")
         return p.read_text(encoding="utf-8")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read().decode("utf-8", "replace")
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404):
+                raise  # a real "no such season", not a hiccup
+            last = e
+        except Exception as e:
+            last = e
+        time.sleep(4 * (attempt + 1))
+    raise last
 
 
 def parse_iso(s: str) -> datetime:
@@ -189,10 +202,14 @@ def jsonld_events(page: str) -> list[dict]:
 
 
 def build_razorbacks(slug: str, cfg: dict) -> list[dict]:
-    page = fetch(RAZORBACKS.format(code=cfg["code"]))
-    raw = jsonld_events(page)
+    for attempt in range(3):  # the site occasionally serves a page shell without the data block
+        page = fetch(RAZORBACKS.format(code=cfg["code"]))
+        raw = jsonld_events(page)
+        if raw or FIXTURES is not None:
+            break
+        time.sleep(6 * (attempt + 1))
     if not raw and "ld+json" not in page:
-        raise RuntimeError("schedule page had no JSON-LD block (site layout changed?)")
+        raise RuntimeError(f"schedule page had no JSON-LD block after 3 tries ({len(page)} bytes; site layout changed?)")
 
     # Optional TV info from ESPN, matched on the Central-time calendar date.
     tv_by_date: dict[str, list[tuple[datetime, str]]] = {}
