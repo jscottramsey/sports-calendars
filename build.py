@@ -217,8 +217,10 @@ def build_razorbacks(slug: str, cfg: dict) -> list[dict]:
     out, seen = [], {}
     for start, day, tba, x, sched in rows:
         name = re.sub(r"\s+", " ", (x.get("name") or "").strip())
-        n = seen[name] = seen.get(name, 0) + 1
-        key = hashlib.sha1(f"{name}#{n}".encode()).hexdigest()[:12]
+        # Poll rankings ("#20 Utah") change weekly; keep them out of the id so the event stays the same event.
+        base = re.sub(r"#\d+\s*", "", name)
+        n = seen[base] = seen.get(base, 0) + 1
+        key = hashlib.sha1(f"{base}#{n}".encode()).hexdigest()[:12]
         est = (x.get("eventStatus") or "")
         status = "POSTPONED" if "Postponed" in est else "CANCELLED" if "Cancel" in est else ""
         loc = ((x.get("location") or {}).get("name") or "").strip()
