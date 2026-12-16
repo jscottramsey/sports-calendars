@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "arkansas-softball",
+  "calendar": "Razorbacks Softball",
+  "type": "time set",
+  "event": "🥎 Arkansas at Stanford",
+  "was": "Thu Feb 18, 2027 (time TBD)",
+  "now": "Thu Feb 18, 2027 8:00 PM CT"
+ },
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "arkansas-softball",
+  "calendar": "Razorbacks Softball",
+  "type": "added",
+  "event": "🥎 Arkansas at Santa Clara",
+  "was": "",
+  "now": "Fri Feb 19, 2027 7:00 PM CT"
+ },
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "arkansas-softball",
+  "calendar": "Razorbacks Softball",
+  "type": "moved",
+  "event": "🥎 Arkansas at UCLA",
+  "was": "Fri Feb 19, 2027 (time TBD)",
+  "now": "Sat Feb 20, 2027 2:00 PM CT"
+ },
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "arkansas-softball",
+  "calendar": "Razorbacks Softball",
+  "type": "time set",
+  "event": "🥎 Arkansas at Cal",
+  "was": "Sat Feb 20, 2027 (time TBD)",
+  "now": "Sat Feb 20, 2027 7:00 PM CT"
+ },
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "arkansas-softball",
+  "calendar": "Razorbacks Softball",
+  "type": "time set",
+  "event": "🥎 Arkansas at Nebraska",
+  "was": "Sun Feb 21, 2027 (time TBD)",
+  "now": "Sun Feb 21, 2027 10:00 AM CT"
+ },
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "arkansas-softball",
+  "calendar": "Razorbacks Softball",
+  "type": "removed",
+  "event": "🥎 Arkansas at Oregon State (time TBA)",
+  "was": "Fri Feb 19, 2027 (time TBD)",
+  "now": ""
+ },
+ {
+  "detected": "2026-12-16T18:54:24+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | USSF-491",
+  "was": "Wed Dec 16, 2026 8:21 PM CT",
+  "now": "Wed Dec 16, 2026 8:25 PM CT"
+ }
+]

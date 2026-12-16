@@ -2039,27 +2039,27 @@
 "uid": "1801fef6f8b4@arkansas-softball"
 },
 "21eadf835020@arkansas-softball": {
-"allday": true,
-"desc": "Time TBA",
-"end": null,
+"allday": false,
+"desc": "",
+"end": "2027-02-20T22:00:00+00:00",
 "location": "Berkeley, Calif.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2027-02-19",
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 1,
+"start": "2027-02-20T20:00:00+00:00",
 "status": "",
-"summary": "🥎 Arkansas at UCLA (time TBA)",
+"summary": "🥎 Arkansas at UCLA",
 "uid": "21eadf835020@arkansas-softball"
 },
 "31693421144d@arkansas-softball": {
-"allday": true,
-"desc": "Time TBA",
-"end": null,
+"allday": false,
+"desc": "",
+"end": "2027-02-21T18:00:00+00:00",
 "location": "Palo Alto, Calif.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2027-02-21",
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 1,
+"start": "2027-02-21T16:00:00+00:00",
 "status": "",
-"summary": "🥎 Arkansas at Nebraska (time TBA)",
+"summary": "🥎 Arkansas at Nebraska",
 "uid": "31693421144d@arkansas-softball"
 },
 "36d936b26b5c@arkansas-softball": {
@@ -2098,18 +2098,6 @@
 "summary": "🥎 Arkansas at LSU (time TBA)",
 "uid": "3be69db6659e@arkansas-softball"
 },
-"4bd4bcbdbbb0@arkansas-softball": {
-"allday": true,
-"desc": "Time TBA",
-"end": null,
-"location": "Berkeley, Calif.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2027-02-19",
-"status": "",
-"summary": "🥎 Arkansas at Oregon State (time TBA)",
-"uid": "4bd4bcbdbbb0@arkansas-softball"
-},
 "4e4873e7a676@arkansas-softball": {
 "allday": false,
 "desc": "",
@@ -2134,6 +2122,18 @@
 "summary": "🥎 Arkansas at Auburn (time TBA)",
 "uid": "509cf696b65c@arkansas-softball"
 },
+"54e2a6cd0deb@arkansas-softball": {
+"allday": false,
+"desc": "",
+"end": "2027-02-20T03:00:00+00:00",
+"location": "Santa Clara, Calif.",
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 0,
+"start": "2027-02-20T01:00:00+00:00",
+"status": "",
+"summary": "🥎 Arkansas at Santa Clara",
+"uid": "54e2a6cd0deb@arkansas-softball"
+},
 "56f51edcf19a@arkansas-softball": {
 "allday": false,
 "desc": "",
@@ -2147,15 +2147,15 @@
 "uid": "56f51edcf19a@arkansas-softball"
 },
 "572ef9daa7a6@arkansas-softball": {
-"allday": true,
-"desc": "Time TBA",
-"end": null,
+"allday": false,
+"desc": "",
+"end": "2027-02-19T04:00:00+00:00",
 "location": "Palo Alto, Calif.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2027-02-18",
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 1,
+"start": "2027-02-19T02:00:00+00:00",
 "status": "",
-"summary": "🥎 Arkansas at Stanford (time TBA)",
+"summary": "🥎 Arkansas at Stanford",
 "uid": "572ef9daa7a6@arkansas-softball"
 },
 "59f0daa3089a@arkansas-softball": {
@@ -2459,15 +2459,15 @@
 "uid": "c8e309f60bd9@arkansas-softball"
 },
 "cb68d25149ea@arkansas-softball": {
-"allday": true,
-"desc": "Time TBA",
-"end": null,
+"allday": false,
+"desc": "",
+"end": "2027-02-21T03:00:00+00:00",
 "location": "Berkeley, Calif.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2027-02-20",
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 1,
+"start": "2027-02-21T01:00:00+00:00",
 "status": "",
-"summary": "🥎 Arkansas at Cal (time TBA)",
+"summary": "🥎 Arkansas at Cal",
 "uid": "cb68d25149ea@arkansas-softball"
 },
 "cbb5dcc5d907@arkansas-softball": {
@@ -4680,11 +4680,11 @@
 "rocket-launches": {
 "ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Government/Top Secret",
+"desc": "Status: On Hold\nProvider: Rocket Lab\nMission type: Government/Top Secret",
 "end": "2026-12-16T18:00:00+00:00",
 "location": "Rocket Lab Launch Complex 2 (Launch Area 0 C), Wallops Flight Facility, Virginia, USA",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 1,
 "start": "2026-12-16T17:30:00+00:00",
 "status": "",
 "summary": "🚀 HASTE | Blizzard",
@@ -4693,11 +4693,11 @@
 "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-17T02:51:00+00:00",
+"end": "2026-12-17T02:55:37+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-17T02:21:00+00:00",
+"modified": "2026-12-16T18:54:24+00:00",
+"seq": 1,
+"start": "2026-12-17T02:25:37+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-491",
 "uid": "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches"
