@@ -2,7 +2,7 @@ name: Build calendar feeds
 
 on:
   schedule:
-    - cron: "53 * * * *"   # hourly
+    - cron: "53 * * * *"   # hourly, at :53 UTC
   workflow_dispatch:
   push:
     branches: [main]
