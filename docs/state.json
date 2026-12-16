@@ -746,161 +746,161 @@
 }
 },
 "arkansas-football": {
-"094597daa7a7@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-11-28T21:15:00+00:00",
+"11d4d6897bb4@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
 "location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-11-28T17:45:00+00:00",
+"start": "2027-11-20",
 "status": "",
-"summary": "🏈 Arkansas vs. LSU",
-"uid": "094597daa7a7@arkansas-football"
+"summary": "🏈 Arkansas vs. Texas (time TBA)",
+"uid": "11d4d6897bb4@arkansas-football"
 },
-"2814efb78be9@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-10-04T02:30:00+00:00",
-"location": "College Station, Texas",
-"modified": "2026-12-16T02:49:58+00:00",
+"16fd852a1201@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Gainesville, Fla.",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-10-03T23:00:00+00:00",
+"start": "2027-11-13",
 "status": "",
-"summary": "🏈 Arkansas at Texas A&M",
-"uid": "2814efb78be9@arkansas-football"
+"summary": "🏈 Arkansas at Florida (time TBA)",
+"uid": "16fd852a1201@arkansas-football"
 },
-"59c0e297c871@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-11-22T00:00:00+00:00",
-"location": "Austin, Texas",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-11-21T20:30:00+00:00",
-"status": "",
-"summary": "🏈 Arkansas at #5 Texas",
-"uid": "59c0e297c871@arkansas-football"
-},
-"671842024b04@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-09-13T05:45:00+00:00",
-"location": "Salt Lake City, Utah",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-09-13T02:15:00+00:00",
-"status": "",
-"summary": "🏈 Arkansas at #20 Utah",
-"uid": "671842024b04@arkansas-football"
-},
-"6818759578b0@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-09-05T23:45:00+00:00",
+"184062a9af03@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
 "location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-09-05T20:15:00+00:00",
+"start": "2027-10-09",
 "status": "",
-"summary": "🏈 Arkansas vs. North Alabama",
-"uid": "6818759578b0@arkansas-football"
+"summary": "🏈 Arkansas vs. Alabama (time TBA)",
+"uid": "184062a9af03@arkansas-football"
 },
-"8abd4329bfdd@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-11-07T21:15:00+00:00",
-"location": "Auburn, Ala.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-11-07T17:45:00+00:00",
-"status": "",
-"summary": "🏈 Arkansas at Auburn",
-"uid": "8abd4329bfdd@arkansas-football"
-},
-"8b2046b3adb8@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-10-18T02:30:00+00:00",
-"location": "Nashville, Tenn.",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-10-17T23:00:00+00:00",
-"status": "",
-"summary": "🏈 Arkansas at Vanderbilt",
-"uid": "8b2046b3adb8@arkansas-football"
-},
-"9c3273d4c146@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-09-19T19:30:00+00:00",
+"1899ffb06440@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
 "location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-09-19T16:00:00+00:00",
+"start": "2027-11-06",
 "status": "",
-"summary": "🏈 Arkansas vs. #2 Georgia",
-"uid": "9c3273d4c146@arkansas-football"
+"summary": "🏈 Arkansas vs. Kentucky (time TBA)",
+"uid": "1899ffb06440@arkansas-football"
 },
-"b2a75bf6b365@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-10-10T23:45:00+00:00",
-"location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"3be69db6659e@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Baton Rouge, La.",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-10-10T20:15:00+00:00",
+"start": "2027-11-27",
 "status": "",
-"summary": "🏈 Arkansas vs. #15 Tennessee",
-"uid": "b2a75bf6b365@arkansas-football"
+"summary": "🏈 Arkansas at LSU (time TBA)",
+"uid": "3be69db6659e@arkansas-football"
 },
-"c6f1d8ec1dce@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-09-27T03:30:00+00:00",
-"location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"50975048ffca@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Starkville, Miss.",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-09-27T00:00:00+00:00",
+"start": "2027-10-02",
 "status": "",
-"summary": "🏈 Arkansas vs. Tulsa",
-"uid": "c6f1d8ec1dce@arkansas-football"
+"summary": "🏈 Arkansas at Mississippi State (time TBA)",
+"uid": "50975048ffca@arkansas-football"
 },
-"d161ef1eeb07@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-11-15T04:15:00+00:00",
+"76060cfde4cb@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
 "location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-11-15T00:45:00+00:00",
+"start": "2027-08-28",
 "status": "",
-"summary": "🏈 Arkansas vs. #17 South Carolina",
-"uid": "d161ef1eeb07@arkansas-football"
+"summary": "🏈 Arkansas vs. Gardner-Webb (time TBA)",
+"uid": "76060cfde4cb@arkansas-football"
 },
-"d45f3b408087@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-11-28T21:15:00+00:00",
+"7bb176b7b049@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
 "location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-11-28T17:45:00+00:00",
+"start": "2027-09-11",
 "status": "",
-"summary": "🏈 Arkansas vs. LSU",
-"uid": "d45f3b408087@arkansas-football"
+"summary": "🏈 Arkansas vs. Oklahoma State (time TBA)",
+"uid": "7bb176b7b049@arkansas-football"
 },
-"f7620b26d33e@arkansas-football": {
-"allday": false,
-"desc": "",
-"end": "2026-11-01T03:15:00+00:00",
-"location": "Fayetteville, Ark.",
-"modified": "2026-12-16T02:49:58+00:00",
+"7e078b7828ba@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Baton Rouge, La.",
+"modified": "2026-12-16T21:56:59+00:00",
 "seq": 0,
-"start": "2026-10-31T23:45:00+00:00",
+"start": "2027-11-27",
 "status": "",
-"summary": "🏈 Arkansas vs. #23 Missouri",
-"uid": "f7620b26d33e@arkansas-football"
+"summary": "🏈 Arkansas at LSU (time TBA)",
+"uid": "7e078b7828ba@arkansas-football"
+},
+"8248604a8576@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Tulsa, Okla.",
+"modified": "2026-12-16T21:56:59+00:00",
+"seq": 0,
+"start": "2027-09-04",
+"status": "",
+"summary": "🏈 Arkansas at Tulsa (time TBA)",
+"uid": "8248604a8576@arkansas-football"
+},
+"ac6b73ff75f1@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Fayetteville, Ark.",
+"modified": "2026-12-16T21:56:59+00:00",
+"seq": 0,
+"start": "2027-09-25",
+"status": "",
+"summary": "🏈 Arkansas vs. Ole Miss (time TBA)",
+"uid": "ac6b73ff75f1@arkansas-football"
+},
+"bb3721672dc6@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Norman, Okla.",
+"modified": "2026-12-16T21:56:59+00:00",
+"seq": 0,
+"start": "2027-10-16",
+"status": "",
+"summary": "🏈 Arkansas at Oklahoma (time TBA)",
+"uid": "bb3721672dc6@arkansas-football"
+},
+"d7f71e47b26f@arkansas-football": {
+"allday": true,
+"desc": "Time TBA",
+"end": null,
+"location": "Columbia, Mo.",
+"modified": "2026-12-16T21:56:59+00:00",
+"seq": 0,
+"start": "2027-10-30",
+"status": "",
+"summary": "🏈 Arkansas at Missouri (time TBA)",
+"uid": "d7f71e47b26f@arkansas-football"
 }
 },
 "arkansas-gymnastics": {
@@ -4484,18 +4484,6 @@
 "summary": "☄️ Ursids meteor shower peak",
 "uid": "shower-ursids-2027@moon-astro"
 },
-"third-quarter-moon-20261101@moon-astro": {
-"allday": false,
-"desc": "",
-"end": "2026-11-01T20:28:00+00:00",
-"location": "",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-11-01T20:28:00+00:00",
-"status": "",
-"summary": "🌗 Third Quarter Moon",
-"uid": "third-quarter-moon-20261101@moon-astro"
-},
 "third-quarter-moon-20261201@moon-astro": {
 "allday": false,
 "desc": "",
@@ -4680,12 +4668,12 @@
 "rocket-launches": {
 "ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches": {
 "allday": false,
-"desc": "Status: On Hold\nProvider: Rocket Lab\nMission type: Government/Top Secret",
-"end": "2026-12-16T18:00:00+00:00",
+"desc": "Status: Launch in Flight\nProvider: Rocket Lab\nMission type: Government/Top Secret",
+"end": "2026-12-16T21:09:00+00:00",
 "location": "Rocket Lab Launch Complex 2 (Launch Area 0 C), Wallops Flight Facility, Virginia, USA",
-"modified": "2026-12-16T18:54:24+00:00",
-"seq": 1,
-"start": "2026-12-16T17:30:00+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
+"seq": 2,
+"start": "2026-12-16T20:39:00+00:00",
 "status": "",
 "summary": "🚀 HASTE | Blizzard",
 "uid": "ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches"
@@ -4693,11 +4681,11 @@
 "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-17T02:55:37+00:00",
+"end": "2026-12-17T04:46:56+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-16T18:54:24+00:00",
-"seq": 1,
-"start": "2026-12-17T02:25:37+00:00",
+"modified": "2026-12-16T21:56:59+00:00",
+"seq": 2,
+"start": "2026-12-17T04:16:56+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-491",
 "uid": "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches"

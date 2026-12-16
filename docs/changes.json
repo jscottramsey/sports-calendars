@@ -61,5 +61,131 @@
   "event": "🚀 Falcon 9 Block 5 | USSF-491",
   "was": "Wed Dec 16, 2026 8:21 PM CT",
   "now": "Wed Dec 16, 2026 8:25 PM CT"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas vs. Gardner-Webb (time TBA)",
+  "was": "",
+  "now": "Sat Aug 28, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at Tulsa (time TBA)",
+  "was": "",
+  "now": "Sat Sep 4, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas vs. Oklahoma State (time TBA)",
+  "was": "",
+  "now": "Sat Sep 11, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas vs. Ole Miss (time TBA)",
+  "was": "",
+  "now": "Sat Sep 25, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at Mississippi State (time TBA)",
+  "was": "",
+  "now": "Sat Oct 2, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas vs. Alabama (time TBA)",
+  "was": "",
+  "now": "Sat Oct 9, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at Oklahoma (time TBA)",
+  "was": "",
+  "now": "Sat Oct 16, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at Missouri (time TBA)",
+  "was": "",
+  "now": "Sat Oct 30, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas vs. Kentucky (time TBA)",
+  "was": "",
+  "now": "Sat Nov 6, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at Florida (time TBA)",
+  "was": "",
+  "now": "Sat Nov 13, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas vs. Texas (time TBA)",
+  "was": "",
+  "now": "Sat Nov 20, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at LSU (time TBA)",
+  "was": "",
+  "now": "Sat Nov 27, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "arkansas-football",
+  "calendar": "Razorbacks Football",
+  "type": "added",
+  "event": "🏈 Arkansas at LSU (time TBA)",
+  "was": "",
+  "now": "Sat Nov 27, 2027 (time TBD)"
+ },
+ {
+  "detected": "2026-12-16T21:56:59+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | USSF-491",
+  "was": "Wed Dec 16, 2026 8:25 PM CT",
+  "now": "Wed Dec 16, 2026 10:16 PM CT"
  }
 ]
