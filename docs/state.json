@@ -4812,14 +4812,14 @@
 },
 "ll2-987c220c-0e1f-41ed-95b4-5980efa8e907@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: CAS Space\nMission type: Unknown",
-"end": "2026-12-16T03:45:00+00:00",
+"desc": "Status: Launch Successful\nProvider: CAS Space\nMission type: Earth Science",
+"end": "2026-12-16T03:51:00+00:00",
 "location": "Yellow Sea (launch location 6), Haiyang Oriental Spaceport",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-16T03:15:00+00:00",
+"modified": "2026-12-16T13:39:05+00:00",
+"seq": 1,
+"start": "2026-12-16T03:21:00+00:00",
 "status": "",
-"summary": "🚀 Kinetica 1 | Unknown Payload",
+"summary": "🚀 Kinetica 1 | 2 satellites",
 "uid": "ll2-987c220c-0e1f-41ed-95b4-5980efa8e907@rocket-launches"
 },
 "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches": {
