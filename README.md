@@ -1,6 +1,6 @@
 # sports-calendars
 
-Free, self-updating calendar feeds, rebuilt every 4 hours by GitHub Actions and served by GitHub Pages.
+Free, self-updating calendar feeds, rebuilt hourly by GitHub Actions and served by GitHub Pages.
 Replaces a paid Stanza subscription.
 
 | Calendar | Feed file | Source |
