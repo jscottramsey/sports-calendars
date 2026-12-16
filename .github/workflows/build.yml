@@ -31,11 +31,7 @@ jobs:
           git config user.name "calendar-bot"
           git config user.email "calendar-bot@users.noreply.github.com"
           git add docs
-          # status.json changes every run; only commit when a feed, the state or the change log moved,
-          # or once a day as a heartbeat so the weekly check can tell the job is alive.
-          if git diff --cached --quiet -- docs ':!docs/status.json' ':!docs/index.html' \
-             && [ "$(date -u +%H)" -ge 4 ]; then
-            echo "No feed changes."; git reset -q; git checkout -- docs 2>/dev/null || true; exit 0
-          fi
+          # Commit every run: status.json carries the build time the weekly health check reads.
+          git diff --cached --quiet && exit 0
           git commit -q -m "Update feeds $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
