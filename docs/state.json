@@ -4680,12 +4680,12 @@
 },
 "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-17T04:46:56+00:00",
+"desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Government/Top Secret",
+"end": "2026-12-17T06:49:16+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-16T21:56:59+00:00",
-"seq": 2,
-"start": "2026-12-17T04:16:56+00:00",
+"modified": "2026-12-17T08:57:49+00:00",
+"seq": 3,
+"start": "2026-12-17T06:19:16+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-491",
 "uid": "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches"
@@ -4797,18 +4797,6 @@
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-19",
 "uid": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches"
-},
-"ll2-987c220c-0e1f-41ed-95b4-5980efa8e907@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: CAS Space\nMission type: Earth Science",
-"end": "2026-12-16T03:51:00+00:00",
-"location": "Yellow Sea (launch location 6), Haiyang Oriental Spaceport",
-"modified": "2026-12-16T13:39:05+00:00",
-"seq": 1,
-"start": "2026-12-16T03:21:00+00:00",
-"status": "",
-"summary": "🚀 Kinetica 1 | 2 satellites",
-"uid": "ll2-987c220c-0e1f-41ed-95b4-5980efa8e907@rocket-launches"
 },
 "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches": {
 "allday": false,
