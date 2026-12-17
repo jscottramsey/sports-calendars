@@ -4666,18 +4666,6 @@
 }
 },
 "rocket-launches": {
-"ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch in Flight\nProvider: Rocket Lab\nMission type: Government/Top Secret",
-"end": "2026-12-16T21:09:00+00:00",
-"location": "Rocket Lab Launch Complex 2 (Launch Area 0 C), Wallops Flight Facility, Virginia, USA",
-"modified": "2026-12-16T21:56:59+00:00",
-"seq": 2,
-"start": "2026-12-16T20:39:00+00:00",
-"status": "",
-"summary": "🚀 HASTE | Blizzard",
-"uid": "ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches"
-},
 "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches": {
 "allday": false,
 "desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Government/Top Secret",
@@ -4689,6 +4677,30 @@
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-491",
 "uid": "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches"
+},
+"ll2-07e945c1-2ec6-4d29-a500-1afbe920440f@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: United Launch Alliance\nMission type: Human Exploration",
+"end": "2027-01-19T20:05:00+00:00",
+"location": "Space Launch Complex 41, Cape Canaveral SFS, FL, USA",
+"modified": "2026-12-17T20:50:06+00:00",
+"seq": 0,
+"start": "2027-01-19T19:35:00+00:00",
+"status": "",
+"summary": "🚀 Atlas V N22 | Starliner-1",
+"uid": "ll2-07e945c1-2ec6-4d29-a500-1afbe920440f@rocket-launches"
+},
+"ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches": {
+"allday": false,
+"desc": "Status: Go for Launch\nProvider: China Aerospace Science and Technology Corporation\nMission type: Unknown",
+"end": "2026-12-24T14:55:00+00:00",
+"location": "Launch Complex 3 (LC-3/LA-1), Xichang Satellite Launch Center, People's Republic of China",
+"modified": "2026-12-17T20:50:06+00:00",
+"seq": 0,
+"start": "2026-12-24T14:25:00+00:00",
+"status": "",
+"summary": "🚀 Long March 2C | Unknown Payload",
+"uid": "ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches"
 },
 "ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches": {
 "allday": false,
@@ -4714,6 +4726,18 @@
 "summary": "🚀 Ariane 62 | Metop-SG B1",
 "uid": "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches"
 },
+"ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",
+"end": "2026-12-28T20:30:00+00:00",
+"location": "Commercial LC-2, Wenchang Space Launch Site, People's Republic of China",
+"modified": "2026-12-17T20:50:06+00:00",
+"seq": 0,
+"start": "2026-12-28T20:00:00+00:00",
+"status": "",
+"summary": "🚀 Long March 12 | SatNet LEO Group TBD?",
+"uid": "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches"
+},
 "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
@@ -4725,6 +4749,18 @@
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
 "uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
+},
+"ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: China Aerospace Science and Technology Corporation\nMission type: Unknown",
+"end": "2026-12-26T10:30:00+00:00",
+"location": "Launch Area 94 (SLS-2 / 603), Jiuquan Satellite Launch Center, People's Republic of China",
+"modified": "2026-12-17T20:50:06+00:00",
+"seq": 0,
+"start": "2026-12-26T10:00:00+00:00",
+"status": "",
+"summary": "🚀 Long March 4B | Unknown Payload",
+"uid": "ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches"
 },
 "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
 "allday": false,
@@ -4812,12 +4848,12 @@
 },
 "ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches": {
 "allday": false,
-"desc": "Status: To Be Confirmed\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",
-"end": "2026-12-20T23:30:00+00:00",
+"desc": "Status: Go for Launch\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",
+"end": "2026-12-21T01:10:00+00:00",
 "location": "Commercial LC-1, Wenchang Space Launch Site, People's Republic of China",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-20T23:00:00+00:00",
+"modified": "2026-12-17T20:50:06+00:00",
+"seq": 1,
+"start": "2026-12-21T00:40:00+00:00",
 "status": "",
 "summary": "🚀 Long March 8A | SatNet LEO Group TBD?",
 "uid": "ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches"
@@ -4833,6 +4869,18 @@
 "status": "",
 "summary": "🚀 Epsilon S | Demo Flight",
 "uid": "ll2-cb0c27fd-496c-4f74-aa04-9c0e5af33e3c@rocket-launches"
+},
+"ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches": {
+"allday": false,
+"desc": "Status: Go for Launch\nProvider: ExPace\nMission type: Unknown",
+"end": "2026-12-21T19:05:00+00:00",
+"location": "Launch Area 95A, Jiuquan Satellite Launch Center, People's Republic of China",
+"modified": "2026-12-17T20:50:06+00:00",
+"seq": 0,
+"start": "2026-12-21T18:35:00+00:00",
+"status": "",
+"summary": "🚀 Kuaizhou 11 | Unknown Payload",
+"uid": "ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches"
 }
 },
 "usmnt": {

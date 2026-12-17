@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-04522dea-1450-48f5-bc9d-2d7f1e637f9b@rocket-launches
-DTSTAMP:20261216T215659Z
-SEQUENCE:2
-DTSTART:20261216T203900Z
-DTEND:20261216T210900Z
-SUMMARY:🚀 HASTE | Blizzard
-LOCATION:Rocket Lab Launch Complex 2 (Launch Area 0 C)\, Wallops Flight Fac
- ility\, Virginia\, USA
-DESCRIPTION:Status: Launch in Flight\nProvider: Rocket Lab\nMission type: G
- overnment/Top Secret
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches
 DTSTAMP:20261217T085749Z
 SEQUENCE:3
@@ -95,15 +82,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches
-DTSTAMP:20261216T024958Z
-SEQUENCE:0
-DTSTART:20261220T230000Z
-DTEND:20261220T233000Z
+DTSTAMP:20261217T205006Z
+SEQUENCE:1
+DTSTART:20261221T004000Z
+DTEND:20261221T011000Z
 SUMMARY:🚀 Long March 8A | SatNet LEO Group TBD?
 LOCATION:Commercial LC-1\, Wenchang Space Launch Site\, People's Republic o
  f China
-DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
- Technology Corporation\nMission type: Communications
+DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
+ chnology Corporation\nMission type: Communications
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -117,6 +104,18 @@ LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New
  Zealand
 DESCRIPTION:Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Te
  chnology
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches
+DTSTAMP:20261217T205006Z
+SEQUENCE:0
+DTSTART:20261221T183500Z
+DTEND:20261221T190500Z
+SUMMARY:🚀 Kuaizhou 11 | Unknown Payload
+LOCATION:Launch Area 95A\, Jiuquan Satellite Launch Center\, People's Repub
+ lic of China
+DESCRIPTION:Status: Go for Launch\nProvider: ExPace\nMission type: Unknown
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -144,6 +143,45 @@ DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches
+DTSTAMP:20261217T205006Z
+SEQUENCE:0
+DTSTART:20261224T142500Z
+DTEND:20261224T145500Z
+SUMMARY:🚀 Long March 2C | Unknown Payload
+LOCATION:Launch Complex 3 (LC-3/LA-1)\, Xichang Satellite Launch Center\, P
+ eople's Republic of China
+DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
+ chnology Corporation\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches
+DTSTAMP:20261217T205006Z
+SEQUENCE:0
+DTSTART:20261226T100000Z
+DTEND:20261226T103000Z
+SUMMARY:🚀 Long March 4B | Unknown Payload
+LOCATION:Launch Area 94 (SLS-2 / 603)\, Jiuquan Satellite Launch Center\, P
+ eople's Republic of China
+DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
+ Technology Corporation\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches
+DTSTAMP:20261217T205006Z
+SEQUENCE:0
+DTSTART:20261228T200000Z
+DTEND:20261228T203000Z
+SUMMARY:🚀 Long March 12 | SatNet LEO Group TBD?
+LOCATION:Commercial LC-2\, Wenchang Space Launch Site\, People's Republic o
+ f China
+DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
+ Technology Corporation\nMission type: Communications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches
 DTSTAMP:20261216T024958Z
 SEQUENCE:0
@@ -153,6 +191,18 @@ SUMMARY:🚀 H3-30 | IGS Optical Time Diversification 1
 LOCATION:Yoshinobu Launch Complex LP-2\, Tanegashima Space Center\, Japan
 DESCRIPTION:Status: Go for Launch\nProvider: Mitsubishi Heavy Industries\nM
  ission type: Government/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-07e945c1-2ec6-4d29-a500-1afbe920440f@rocket-launches
+DTSTAMP:20261217T205006Z
+SEQUENCE:0
+DTSTART:20270119T193500Z
+DTEND:20270119T200500Z
+SUMMARY:🚀 Atlas V N22 | Starliner-1
+LOCATION:Space Launch Complex 41\, Cape Canaveral SFS\, FL\, USA
+DESCRIPTION:Status: To Be Confirmed\nProvider: United Launch Alliance\nMiss
+ ion type: Human Exploration
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

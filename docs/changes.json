@@ -187,5 +187,14 @@
   "event": "🚀 Falcon 9 Block 5 | USSF-491",
   "was": "Wed Dec 16, 2026 8:25 PM CT",
   "now": "Wed Dec 16, 2026 10:16 PM CT"
+ },
+ {
+  "detected": "2026-12-17T20:50:06+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Long March 8A | SatNet LEO Group TBD?",
+  "was": "Sun Dec 20, 2026 5:00 PM CT",
+  "now": "Sun Dec 20, 2026 6:40 PM CT"
  }
 ]
