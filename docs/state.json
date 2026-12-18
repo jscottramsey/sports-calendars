@@ -4678,6 +4678,18 @@
 "summary": "🚀 Atlas V N22 | Starliner-1",
 "uid": "ll2-07e945c1-2ec6-4d29-a500-1afbe920440f@rocket-launches"
 },
+"ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Government/Top Secret",
+"end": "2026-12-28T02:18:00+00:00",
+"location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
+"modified": "2026-12-18T18:27:02+00:00",
+"seq": 0,
+"start": "2026-12-28T01:48:00+00:00",
+"status": "",
+"summary": "🚀 Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+"uid": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches"
+},
 "ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: China Aerospace Science and Technology Corporation\nMission type: Unknown",
@@ -4701,18 +4713,6 @@
 "status": "",
 "summary": "🚀 H3-30 | IGS Optical Time Diversification 1",
 "uid": "ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches"
-},
-"ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches": {
-"allday": false,
-"desc": "Status: To Be Confirmed\nProvider: Arianespace\nMission type: Earth Science",
-"end": "2026-12-19T01:07:05+00:00",
-"location": "Ariane Launch Area 4, Guiana Space Centre, French Guiana",
-"modified": "2026-12-18T05:57:48+00:00",
-"seq": 1,
-"start": "2026-12-19T00:37:05+00:00",
-"status": "",
-"summary": "🚀 Ariane 62 | Metop-SG B1",
-"uid": "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches"
 },
 "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches": {
 "allday": false,
@@ -4750,6 +4750,18 @@
 "summary": "🚀 Long March 4B | Unknown Payload",
 "uid": "ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches"
 },
+"ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Government/Top Secret",
+"end": "2027-01-03T09:20:00+00:00",
+"location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
+"modified": "2026-12-18T18:27:02+00:00",
+"seq": 0,
+"start": "2027-01-03T08:50:00+00:00",
+"status": "",
+"summary": "🚀 Falcon 9 Block 5 | NROL-195",
+"uid": "ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches"
+},
 "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Technology",
@@ -4776,14 +4788,14 @@
 },
 "ll2-71b49ac5-941f-4804-9943-e9346877914a@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: China Aerospace Science and Technology Corporation\nMission type: Unknown",
-"end": "2026-12-18T17:40:00+00:00",
+"desc": "Status: Launch Successful\nProvider: China Aerospace Science and Technology Corporation\nMission type: Government/Top Secret",
+"end": "2026-12-18T17:42:00+00:00",
 "location": "Launch Complex 9A, Taiyuan Satellite Launch Center, People's Republic of China",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-18T17:10:00+00:00",
+"modified": "2026-12-18T18:27:02+00:00",
+"seq": 1,
+"start": "2026-12-18T17:12:00+00:00",
 "status": "",
-"summary": "🚀 Long March 6A | Unknown Payload",
+"summary": "🚀 Long March 6A | Yaogan 50-05",
 "uid": "ll2-71b49ac5-941f-4804-9943-e9346877914a@rocket-launches"
 },
 "ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches": {
@@ -4813,11 +4825,11 @@
 "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-22T20:46:00+00:00",
+"end": "2026-12-23T20:32:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-22T20:16:00+00:00",
+"modified": "2026-12-18T18:27:02+00:00",
+"seq": 1,
+"start": "2026-12-23T20:02:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-19",
 "uid": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches"

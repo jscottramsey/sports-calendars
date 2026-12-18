@@ -9,27 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
 UID:ll2-71b49ac5-941f-4804-9943-e9346877914a@rocket-launches
-DTSTAMP:20261216T024958Z
-SEQUENCE:0
-DTSTART:20261218T171000Z
-DTEND:20261218T174000Z
-SUMMARY:🚀 Long March 6A | Unknown Payload
+DTSTAMP:20261218T182702Z
+SEQUENCE:1
+DTSTART:20261218T171200Z
+DTEND:20261218T174200Z
+SUMMARY:🚀 Long March 6A | Yaogan 50-05
 LOCATION:Launch Complex 9A\, Taiyuan Satellite Launch Center\, People's Rep
  ublic of China
-DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
- chnology Corporation\nMission type: Unknown
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches
-DTSTAMP:20261218T055748Z
-SEQUENCE:1
-DTSTART:20261219T003705Z
-DTEND:20261219T010705Z
-SUMMARY:🚀 Ariane 62 | Metop-SG B1
-LOCATION:Ariane Launch Area 4\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: To Be Confirmed\nProvider: Arianespace\nMission type: E
- arth Science
+DESCRIPTION:Status: Launch Successful\nProvider: China Aerospace Science an
+ d Technology Corporation\nMission type: Government/Top Secret
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -107,18 +95,6 @@ DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Tech
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
-DTSTAMP:20261216T024958Z
-SEQUENCE:0
-DTSTART:20261222T201600Z
-DTEND:20261222T204600Z
-SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-19
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
- ations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
 DTSTAMP:20261216T024958Z
 SEQUENCE:0
@@ -128,6 +104,18 @@ SUMMARY:🚀 Vega-C | IRIDE 1
 LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
 DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
  h Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
+DTSTAMP:20261218T182702Z
+SEQUENCE:1
+DTSTART:20261223T200200Z
+DTEND:20261223T203200Z
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-19
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -169,6 +157,18 @@ DESCRIPTION:Status: To Be Confirmed\nProvider: China Rocket Co. Ltd.\nMissi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches
+DTSTAMP:20261218T182702Z
+SEQUENCE:0
+DTSTART:20261228T014800Z
+DTEND:20261228T021800Z
+SUMMARY:🚀 Falcon 9 Block 5 | USSF-xxx ("R-9")
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Confirmed\nProvider: SpaceX\nMission type: Govern
+ ment/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches
 DTSTAMP:20261217T205006Z
 SEQUENCE:0
@@ -179,6 +179,18 @@ LOCATION:Commercial LC-2\, Wenchang Space Launch Site\, People's Republic o
  f China
 DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
  Technology Corporation\nMission type: Communications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches
+DTSTAMP:20261218T182702Z
+SEQUENCE:0
+DTSTART:20270103T085000Z
+DTEND:20270103T092000Z
+SUMMARY:🚀 Falcon 9 Block 5 | NROL-195
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Confirmed\nProvider: SpaceX\nMission type: Govern
+ ment/Top Secret
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
