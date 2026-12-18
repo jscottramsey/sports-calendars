@@ -1,117 +1,117 @@
 {
- "generated": "2026-12-18T05:57:48+00:00",
+ "generated": "2026-12-18T13:27:13+00:00",
  "feeds": {
   "arkansas-football": {
    "name": "Razorbacks Football",
    "ok": true,
    "events": 13,
    "upcoming": 13,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "arkansas-mbb": {
    "name": "Razorbacks Men's Basketball",
    "ok": true,
    "events": 44,
    "upcoming": 26,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "arkansas-wbb": {
    "name": "Razorbacks Women's Basketball",
    "ok": true,
    "events": 32,
    "upcoming": 20,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "arkansas-baseball": {
    "name": "Razorbacks Baseball",
    "ok": true,
    "events": 62,
    "upcoming": 58,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "arkansas-softball": {
    "name": "Razorbacks Softball",
    "ok": true,
    "events": 53,
    "upcoming": 53,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "arkansas-soccer": {
    "name": "Razorbacks Soccer",
    "ok": true,
    "events": 23,
    "upcoming": 0,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "arkansas-gymnastics": {
    "name": "Razorbacks Gymnastics",
    "ok": true,
    "events": 19,
    "upcoming": 19,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "giants": {
    "name": "New York Giants",
    "ok": true,
    "events": 17,
    "upcoming": 4,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "chiefs": {
    "name": "Kansas City Chiefs",
    "ok": true,
    "events": 17,
    "upcoming": 4,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "kc-current": {
    "name": "Kansas City Current",
    "ok": true,
    "events": 30,
    "upcoming": 30,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "usmnt": {
    "name": "USMNT",
    "ok": true,
    "events": 1,
    "upcoming": 1,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "uswnt": {
    "name": "USWNT",
    "ok": true,
    "events": 10,
    "upcoming": 10,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "rocket-launches": {
    "name": "Rocket Launches",
    "ok": true,
-   "events": 19,
+   "events": 18,
    "upcoming": 18,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   },
   "moon-astro": {
    "name": "Moon & Astro",
    "ok": true,
    "events": 77,
    "upcoming": 69,
-   "last_good": "2026-12-18T05:57:48+00:00",
-   "checked": "2026-12-18T05:57:48+00:00"
+   "last_good": "2026-12-18T13:27:13+00:00",
+   "checked": "2026-12-18T13:27:13+00:00"
   }
  }
 }

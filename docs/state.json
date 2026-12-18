@@ -4666,18 +4666,6 @@
 }
 },
 "rocket-launches": {
-"ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-17T06:49:16+00:00",
-"location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-17T08:57:49+00:00",
-"seq": 3,
-"start": "2026-12-17T06:19:16+00:00",
-"status": "",
-"summary": "🚀 Falcon 9 Block 5 | USSF-491",
-"uid": "ll2-05ffd064-8ad7-417e-a36c-905f046c602f@rocket-launches"
-},
 "ll2-07e945c1-2ec6-4d29-a500-1afbe920440f@rocket-launches": {
 "allday": false,
 "desc": "Status: To Be Confirmed\nProvider: United Launch Alliance\nMission type: Human Exploration",
