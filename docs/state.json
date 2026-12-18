@@ -4716,12 +4716,12 @@
 },
 "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: Arianespace\nMission type: Earth Science",
-"end": "2026-12-18T01:06:00+00:00",
+"desc": "Status: To Be Confirmed\nProvider: Arianespace\nMission type: Earth Science",
+"end": "2026-12-19T01:07:05+00:00",
 "location": "Ariane Launch Area 4, Guiana Space Centre, French Guiana",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-18T00:36:00+00:00",
+"modified": "2026-12-18T05:57:48+00:00",
+"seq": 1,
+"start": "2026-12-19T00:37:05+00:00",
 "status": "",
 "summary": "🚀 Ariane 62 | Metop-SG B1",
 "uid": "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches"
@@ -4741,11 +4741,11 @@
 "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-19T17:05:00+00:00",
+"end": "2026-12-20T21:15:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-19T16:35:00+00:00",
+"modified": "2026-12-18T05:57:48+00:00",
+"seq": 1,
+"start": "2026-12-20T20:45:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
 "uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
@@ -4764,12 +4764,12 @@
 },
 "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
 "allday": false,
-"desc": "Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Technology",
-"end": "2026-12-21T02:15:00+00:00",
+"desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Technology",
+"end": "2026-12-22T02:15:00+00:00",
 "location": "Unknown Pad, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-12-21T01:45:00+00:00",
+"modified": "2026-12-18T05:57:48+00:00",
+"seq": 1,
+"start": "2026-12-22T01:45:00+00:00",
 "status": "",
 "summary": "🚀 Electron | LOXSAT 1",
 "uid": "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches"
@@ -4881,6 +4881,18 @@
 "status": "",
 "summary": "🚀 Kuaizhou 11 | Unknown Payload",
 "uid": "ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches"
+},
+"ll2-fa12ae06-9a43-447b-836b-977e5a3fdc97@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: China Rocket Co. Ltd.\nMission type: Unknown",
+"end": "2026-12-27T00:30:00+00:00",
+"location": "Rizhao offshore launch location, Haiyang Oriental Spaceport",
+"modified": "2026-12-18T05:57:48+00:00",
+"seq": 0,
+"start": "2026-12-27T00:00:00+00:00",
+"status": "",
+"summary": "🚀 Smart Dragon 3 | Unknown Payload",
+"uid": "ll2-fa12ae06-9a43-447b-836b-977e5a3fdc97@rocket-launches"
 }
 },
 "usmnt": {

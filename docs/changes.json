@@ -196,5 +196,32 @@
   "event": "🚀 Long March 8A | SatNet LEO Group TBD?",
   "was": "Sun Dec 20, 2026 5:00 PM CT",
   "now": "Sun Dec 20, 2026 6:40 PM CT"
+ },
+ {
+  "detected": "2026-12-18T05:57:48+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Ariane 62 | Metop-SG B1",
+  "was": "Thu Dec 17, 2026 6:36 PM CT",
+  "now": "Fri Dec 18, 2026 6:37 PM CT"
+ },
+ {
+  "detected": "2026-12-18T05:57:48+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
+  "was": "Sat Dec 19, 2026 10:35 AM CT",
+  "now": "Sun Dec 20, 2026 2:45 PM CT"
+ },
+ {
+  "detected": "2026-12-18T05:57:48+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Electron | LOXSAT 1",
+  "was": "Sun Dec 20, 2026 7:45 PM CT",
+  "now": "Mon Dec 21, 2026 7:45 PM CT"
  }
 ]
