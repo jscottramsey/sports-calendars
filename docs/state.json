@@ -4680,14 +4680,14 @@
 },
 "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches": {
 "allday": false,
-"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Government/Top Secret",
+"desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
 "end": "2026-12-28T02:18:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-18T18:27:02+00:00",
-"seq": 0,
+"modified": "2026-12-18T22:28:48+00:00",
+"seq": 1,
 "start": "2026-12-28T01:48:00+00:00",
 "status": "",
-"summary": "🚀 Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+"summary": "🚀 Falcon 9 Block 5 | USSF-494",
 "uid": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches"
 },
 "ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches": {
@@ -4761,18 +4761,6 @@
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | NROL-195",
 "uid": "ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches"
-},
-"ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
-"allday": false,
-"desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Technology",
-"end": "2026-12-22T02:15:00+00:00",
-"location": "Unknown Pad, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-18T05:57:48+00:00",
-"seq": 1,
-"start": "2026-12-22T01:45:00+00:00",
-"status": "",
-"summary": "🚀 Electron | LOXSAT 1",
-"uid": "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches"
 },
 "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches": {
 "allday": false,

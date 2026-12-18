@@ -82,19 +82,6 @@ DESCRIPTION:Status: Go for Launch\nProvider: ExPace\nMission type: Unknown
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches
-DTSTAMP:20261218T055748Z
-SEQUENCE:1
-DTSTART:20261222T014500Z
-DTEND:20261222T021500Z
-SUMMARY:🚀 Electron | LOXSAT 1
-LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
- Zealand
-DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Tech
- nology
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
 DTSTAMP:20261216T024958Z
 SEQUENCE:0
@@ -158,14 +145,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches
-DTSTAMP:20261218T182702Z
-SEQUENCE:0
+DTSTAMP:20261218T222848Z
+SEQUENCE:1
 DTSTART:20261228T014800Z
 DTEND:20261228T021800Z
-SUMMARY:🚀 Falcon 9 Block 5 | USSF-xxx ("R-9")
+SUMMARY:🚀 Falcon 9 Block 5 | USSF-494
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nProvider: SpaceX\nMission type: Govern
- ment/Top Secret
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Governme
+ nt/Top Secret
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
