@@ -4714,6 +4714,18 @@
 "summary": "🚀 H3-30 | IGS Optical Time Diversification 1",
 "uid": "ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches"
 },
+"ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches": {
+"allday": false,
+"desc": "Status: Go for Launch\nProvider: Arianespace\nMission type: Earth Science",
+"end": "2026-12-20T01:06:00+00:00",
+"location": "Ariane Launch Area 4, Guiana Space Centre, French Guiana",
+"modified": "2026-12-19T01:43:49+00:00",
+"seq": 0,
+"start": "2026-12-20T00:36:00+00:00",
+"status": "",
+"summary": "🚀 Ariane 62 | Metop-SG B1",
+"uid": "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches"
+},
 "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches": {
 "allday": false,
 "desc": "Status: To Be Confirmed\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",

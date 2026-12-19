@@ -33,6 +33,18 @@ DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches
+DTSTAMP:20261219T014349Z
+SEQUENCE:0
+DTSTART:20261220T003600Z
+DTEND:20261220T010600Z
+SUMMARY:🚀 Ariane 62 | Metop-SG B1
+LOCATION:Ariane Launch Area 4\, Guiana Space Centre\, French Guiana
+DESCRIPTION:Status: Go for Launch\nProvider: Arianespace\nMission type: Ear
+ th Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
 DTSTAMP:20261218T055748Z
 SEQUENCE:1
