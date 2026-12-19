@@ -22,14 +22,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches
-DTSTAMP:20261216T024958Z
-SEQUENCE:0
-DTSTART:20261219T085300Z
-DTEND:20261219T092300Z
+DTSTAMP:20261219T133804Z
+SEQUENCE:1
+DTSTART:20261219T111800Z
+DTEND:20261219T114800Z
 SUMMARY:🚀 Falcon 9 Block 5 | Amazon Leo (LF-04)
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
- ations
+DESCRIPTION:Status: Launch in Flight\nProvider: SpaceX\nMission type: Commu
+ nications
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -132,15 +132,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches
-DTSTAMP:20261217T205006Z
-SEQUENCE:0
-DTSTART:20261226T100000Z
-DTEND:20261226T103000Z
+DTSTAMP:20261219T133804Z
+SEQUENCE:1
+DTSTART:20261226T114000Z
+DTEND:20261226T121000Z
 SUMMARY:🚀 Long March 4B | Unknown Payload
 LOCATION:Launch Area 94 (SLS-2 / 603)\, Jiuquan Satellite Launch Center\, P
  eople's Republic of China
-DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
- Technology Corporation\nMission type: Unknown
+DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
+ chnology Corporation\nMission type: Unknown
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
