@@ -4786,18 +4786,6 @@
 "summary": "🚀 KAIROS | JSDF SDA Demonstration satellite",
 "uid": "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches"
 },
-"ll2-71b49ac5-941f-4804-9943-e9346877914a@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: China Aerospace Science and Technology Corporation\nMission type: Government/Top Secret",
-"end": "2026-12-18T17:42:00+00:00",
-"location": "Launch Complex 9A, Taiyuan Satellite Launch Center, People's Republic of China",
-"modified": "2026-12-18T18:27:02+00:00",
-"seq": 1,
-"start": "2026-12-18T17:12:00+00:00",
-"status": "",
-"summary": "🚀 Long March 6A | Yaogan 50-05",
-"uid": "ll2-71b49ac5-941f-4804-9943-e9346877914a@rocket-launches"
-},
 "ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
@@ -4836,11 +4824,11 @@
 },
 "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches": {
 "allday": false,
-"desc": "Status: Launch in Flight\nProvider: SpaceX\nMission type: Communications",
+"desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Communications",
 "end": "2026-12-19T11:48:00+00:00",
 "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA",
-"modified": "2026-12-19T13:38:04+00:00",
-"seq": 1,
+"modified": "2026-12-19T17:56:44+00:00",
+"seq": 2,
 "start": "2026-12-19T11:18:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Amazon Leo (LF-04)",
