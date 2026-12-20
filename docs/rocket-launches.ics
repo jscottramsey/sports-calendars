@@ -8,18 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
-DTSTAMP:20261220T202007Z
-SEQUENCE:1
-DTSTART:20261220T211045Z
-DTEND:20261220T214045Z
-SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
-LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
- ations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches
 DTSTAMP:20261217T205006Z
 SEQUENCE:1
@@ -42,6 +30,18 @@ SUMMARY:🚀 Kuaizhou 11 | Unknown Payload
 LOCATION:Launch Area 95A\, Jiuquan Satellite Launch Center\, People's Repub
  lic of China
 DESCRIPTION:Status: Go for Launch\nProvider: ExPace\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
+DTSTAMP:20261220T235643Z
+SEQUENCE:2
+DTSTART:20261221T210000Z
+DTEND:20261221T213000Z
+SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
+LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
