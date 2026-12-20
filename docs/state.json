@@ -4834,18 +4834,6 @@
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-19",
 "uid": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches"
 },
-"ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-19T11:48:00+00:00",
-"location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA",
-"modified": "2026-12-19T17:56:44+00:00",
-"seq": 2,
-"start": "2026-12-19T11:18:00+00:00",
-"status": "",
-"summary": "🚀 Falcon 9 Block 5 | Amazon Leo (LF-04)",
-"uid": "ll2-9b9db235-8ffb-4569-b09b-0e852ad231a0@rocket-launches"
-},
 "ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",
