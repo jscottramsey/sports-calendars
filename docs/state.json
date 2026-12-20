@@ -4741,11 +4741,11 @@
 "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-20T21:15:00+00:00",
+"end": "2026-12-20T21:29:29+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-18T05:57:48+00:00",
-"seq": 1,
-"start": "2026-12-20T20:45:00+00:00",
+"modified": "2026-12-20T05:42:56+00:00",
+"seq": 2,
+"start": "2026-12-20T20:59:29+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
 "uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
