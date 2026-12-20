@@ -8,23 +8,11 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
-DTSTAMP:20261220T054256Z
-SEQUENCE:2
-DTSTART:20261220T205929Z
-DTEND:20261220T212929Z
-SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
- ations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
-DTSTAMP:20261216T024958Z
-SEQUENCE:0
-DTSTART:20261220T210000Z
-DTEND:20261220T213000Z
+DTSTAMP:20261220T202007Z
+SEQUENCE:1
+DTSTART:20261220T211045Z
+DTEND:20261220T214045Z
 SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
@@ -94,12 +82,12 @@ DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
-DTSTAMP:20261218T182702Z
-SEQUENCE:1
+UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
+DTSTAMP:20261220T202007Z
+SEQUENCE:3
 DTSTART:20261223T200200Z
 DTEND:20261223T203200Z
-SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-19
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
  ations
@@ -166,6 +154,18 @@ LOCATION:Commercial LC-2\, Wenchang Space Launch Site\, People's Republic o
  f China
 DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
  Technology Corporation\nMission type: Communications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
+DTSTAMP:20261220T202007Z
+SEQUENCE:2
+DTSTART:20261230T182100Z
+DTEND:20261230T185100Z
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-19
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
