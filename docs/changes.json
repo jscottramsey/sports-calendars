@@ -241,5 +241,14 @@
   "event": "🚀 Long March 4B | Unknown Payload",
   "was": "Sat Dec 26, 2026 4:00 AM CT",
   "now": "Sat Dec 26, 2026 5:40 AM CT"
+ },
+ {
+  "detected": "2026-12-20T00:07:50+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Ariane 62 | Metop-SG B1",
+  "was": "Sat Dec 19, 2026 6:36 PM CT",
+  "now": "Mon Dec 21, 2026 6:36 PM CT"
  }
 ]

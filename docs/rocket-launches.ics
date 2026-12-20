@@ -20,18 +20,6 @@ DESCRIPTION:Status: Launch Successful\nProvider: SpaceX\nMission type: Comm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches
-DTSTAMP:20261219T014349Z
-SEQUENCE:0
-DTSTART:20261220T003600Z
-DTEND:20261220T010600Z
-SUMMARY:🚀 Ariane 62 | Metop-SG B1
-LOCATION:Ariane Launch Area 4\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: Go for Launch\nProvider: Arianespace\nMission type: Ear
- th Science
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
 DTSTAMP:20261218T055748Z
 SEQUENCE:1
@@ -78,6 +66,31 @@ SUMMARY:🚀 Kuaizhou 11 | Unknown Payload
 LOCATION:Launch Area 95A\, Jiuquan Satellite Launch Center\, People's Repub
  lic of China
 DESCRIPTION:Status: Go for Launch\nProvider: ExPace\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches
+DTSTAMP:20261220T000750Z
+SEQUENCE:1
+DTSTART:20261222T003600Z
+DTEND:20261222T010600Z
+SUMMARY:🚀 Ariane 62 | Metop-SG B1
+LOCATION:Ariane Launch Area 4\, Guiana Space Centre\, French Guiana
+DESCRIPTION:Status: Go for Launch\nProvider: Arianespace\nMission type: Ear
+ th Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches
+DTSTAMP:20261220T000750Z
+SEQUENCE:0
+DTSTART:20261222T014500Z
+DTEND:20261222T021500Z
+SUMMARY:🚀 Electron | LOX'd & Loaded (LOXSAT 1)
+LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
+ Zealand
+DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Tech
+ nology
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

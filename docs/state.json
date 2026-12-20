@@ -4717,11 +4717,11 @@
 "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: Arianespace\nMission type: Earth Science",
-"end": "2026-12-20T01:06:00+00:00",
+"end": "2026-12-22T01:06:00+00:00",
 "location": "Ariane Launch Area 4, Guiana Space Centre, French Guiana",
-"modified": "2026-12-19T01:43:49+00:00",
-"seq": 0,
-"start": "2026-12-20T00:36:00+00:00",
+"modified": "2026-12-20T00:07:50+00:00",
+"seq": 1,
+"start": "2026-12-22T00:36:00+00:00",
 "status": "",
 "summary": "🚀 Ariane 62 | Metop-SG B1",
 "uid": "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches"
@@ -4773,6 +4773,18 @@
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | NROL-195",
 "uid": "ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches"
+},
+"ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
+"allday": false,
+"desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Technology",
+"end": "2026-12-22T02:15:00+00:00",
+"location": "Unknown Pad, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+"modified": "2026-12-20T00:07:50+00:00",
+"seq": 0,
+"start": "2026-12-22T01:45:00+00:00",
+"status": "",
+"summary": "🚀 Electron | LOX'd & Loaded (LOXSAT 1)",
+"uid": "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches"
 },
 "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches": {
 "allday": false,
