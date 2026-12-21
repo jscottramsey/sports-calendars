@@ -295,5 +295,14 @@
   "event": "🚀 Starship | Starlink Group 31-3 (Starship Flight 16)",
   "was": "Sun Dec 20, 2026 3:10 PM CT",
   "now": "Mon Dec 21, 2026 3:00 PM CT"
+ },
+ {
+  "detected": "2026-12-21T06:27:34+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Electron | LOX'd & Loaded (LOXSAT 1)",
+  "was": "Mon Dec 21, 2026 7:45 PM CT",
+  "now": "Tue Dec 22, 2026 7:45 PM CT"
  }
 ]
