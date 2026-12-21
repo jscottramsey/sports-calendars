@@ -4801,11 +4801,11 @@
 "ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-21T21:30:00+00:00",
+"end": "2026-12-21T21:31:35+00:00",
 "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA",
-"modified": "2026-12-20T23:56:43+00:00",
-"seq": 2,
-"start": "2026-12-21T21:00:00+00:00",
+"modified": "2026-12-21T16:19:32+00:00",
+"seq": 3,
+"start": "2026-12-21T21:01:35+00:00",
 "status": "",
 "summary": "🚀 Starship | Starlink Group 31-3 (Starship Flight 16)",
 "uid": "ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches"
