@@ -313,5 +313,32 @@
   "event": "🚀 Starship | Starlink Group 31-3 (Starship Flight 16)",
   "was": "Mon Dec 21, 2026 3:00 PM CT",
   "now": "Mon Dec 21, 2026 3:01 PM CT"
+ },
+ {
+  "detected": "2026-12-21T23:17:36+00:00",
+  "feed": "arkansas-mbb",
+  "calendar": "Razorbacks Men's Basketball",
+  "type": "moved",
+  "event": "🏀 Arkansas at Tennessee",
+  "was": "Sat Jan 16, 2027 11:00 AM CT",
+  "now": "Sat Jan 16, 2027 1:00 PM CT"
+ },
+ {
+  "detected": "2026-12-21T23:17:36+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Ariane 62 | Metop-SG B1",
+  "was": "Mon Dec 21, 2026 6:36 PM CT",
+  "now": "Tue Dec 22, 2026 6:36 PM CT"
+ },
+ {
+  "detected": "2026-12-21T23:17:36+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Vega-C | IRIDE 1",
+  "was": "Wed Dec 23, 2026 3:44 AM CT",
+  "now": "Sat Dec 26, 2026 3:44 AM CT"
  }
 ]
