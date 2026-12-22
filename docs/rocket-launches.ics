@@ -8,26 +8,14 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
-DTSTAMP:20261222T042137Z
-SEQUENCE:5
-DTSTART:20261221T211357Z
-DTEND:20261221T214357Z
-SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
-LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:Status: Launch in Flight\nProvider: SpaceX\nMission type: Commu
- nications
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches
-DTSTAMP:20261221T062734Z
-SEQUENCE:1
-DTSTART:20261223T014500Z
-DTEND:20261223T021500Z
+DTSTAMP:20261222T235827Z
+SEQUENCE:2
+DTSTART:20261223T044500Z
+DTEND:20261223T051500Z
 SUMMARY:🚀 Electron | LOX'd & Loaded (LOXSAT 1)
-LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
- Zealand
+LOCATION:Rocket Lab Launch Complex 1B\, Rocket Lab Launch Complex 1\, Mahia
+  Peninsula\, New Zealand
 DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Tech
  nology
 TRANSP:TRANSPARENT
