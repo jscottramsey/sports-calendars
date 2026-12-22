@@ -340,5 +340,14 @@
   "event": "🚀 Vega-C | IRIDE 1",
   "was": "Wed Dec 23, 2026 3:44 AM CT",
   "now": "Sat Dec 26, 2026 3:44 AM CT"
+ },
+ {
+  "detected": "2026-12-22T12:10:38+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Smart Dragon 3 | Geely Constellation Group 07?",
+  "was": "Sat Dec 26, 2026 6:00 PM CT",
+  "now": "Sat Dec 26, 2026 6:50 PM CT"
  }
 ]

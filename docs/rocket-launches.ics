@@ -122,14 +122,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-fa12ae06-9a43-447b-836b-977e5a3fdc97@rocket-launches
-DTSTAMP:20261218T055748Z
-SEQUENCE:0
-DTSTART:20261227T000000Z
-DTEND:20261227T003000Z
-SUMMARY:🚀 Smart Dragon 3 | Unknown Payload
-LOCATION:Rizhao offshore launch location\, Haiyang Oriental Spaceport
-DESCRIPTION:Status: To Be Confirmed\nProvider: China Rocket Co. Ltd.\nMissi
- on type: Unknown
+DTSTAMP:20261222T121038Z
+SEQUENCE:1
+DTSTART:20261227T005000Z
+DTEND:20261227T012000Z
+SUMMARY:🚀 Smart Dragon 3 | Geely Constellation Group 07?
+LOCATION:Haiyang offshore launch location\, Haiyang Oriental Spaceport
+DESCRIPTION:Status: Go for Launch\nProvider: China Rocket Co. Ltd.\nMission
+  type: Communications
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
