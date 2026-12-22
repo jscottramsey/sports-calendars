@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-b6d8c3ba-e676-4366-b3fe-5769486a91ce@rocket-launches
-DTSTAMP:20261221T062734Z
-SEQUENCE:2
-DTSTART:20261221T004600Z
-DTEND:20261221T011600Z
-SUMMARY:🚀 Long March 8A | SatNet LEO Group 32
-LOCATION:Commercial LC-1\, Wenchang Space Launch Site\, People's Republic o
- f China
-DESCRIPTION:Status: Launch Successful\nProvider: China Aerospace Science an
- d Technology Corporation\nMission type: Communications
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches
 DTSTAMP:20261221T231736Z
 SEQUENCE:1
@@ -35,10 +22,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
-DTSTAMP:20261221T231736Z
-SEQUENCE:4
-DTSTART:20261221T211356Z
-DTEND:20261221T214356Z
+DTSTAMP:20261222T042137Z
+SEQUENCE:5
+DTSTART:20261221T211357Z
+DTEND:20261221T214357Z
 SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:Status: Launch in Flight\nProvider: SpaceX\nMission type: Commu
@@ -93,6 +80,19 @@ LOCATION:Launch Complex 3 (LC-3/LA-1)\, Xichang Satellite Launch Center\, P
  eople's Republic of China
 DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
  chnology Corporation\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
+DTSTAMP:20261222T042137Z
+SEQUENCE:0
+DTSTART:20261226T051500Z
+DTEND:20261226T054500Z
+SUMMARY:🚀 Electron | BlackSky Gen-3 7
+LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
+ Zealand
+DESCRIPTION:Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Ea
+ rth Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
