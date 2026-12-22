@@ -3147,15 +3147,15 @@
 "uid": "espn-401873153@chiefs"
 },
 "espn-401873158@chiefs": {
-"allday": true,
-"desc": "Time TBD\nRegular Season",
-"end": null,
+"allday": false,
+"desc": "TV: Peacock\nRegular Season",
+"end": "2027-01-03T04:15:00+00:00",
 "location": "SoFi Stadium, Inglewood, CA",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2027-01-03",
+"modified": "2026-12-22T19:40:11+00:00",
+"seq": 1,
+"start": "2027-01-03T01:00:00+00:00",
 "status": "",
-"summary": "🏈 Kansas City Chiefs at Los Angeles Chargers (time TBD)",
+"summary": "🏈 Kansas City Chiefs at Los Angeles Chargers",
 "uid": "espn-401873158@chiefs"
 },
 "espn-401873178@chiefs": {
@@ -4280,6 +4280,18 @@
 "summary": "🌑 New Moon",
 "uid": "new-moon-20271227@moon-astro"
 },
+"new-moon-20280126@moon-astro": {
+"allday": false,
+"desc": "",
+"end": "2028-01-26T15:12:00+00:00",
+"location": "",
+"modified": "2026-12-22T19:40:11+00:00",
+"seq": 0,
+"start": "2028-01-26T15:12:00+00:00",
+"status": "",
+"summary": "🌑 New Moon",
+"uid": "new-moon-20280126@moon-astro"
+},
 "season-202612@moon-astro": {
 "allday": false,
 "desc": "",
@@ -4714,18 +4726,6 @@
 "summary": "🚀 H3-30 | IGS Optical Time Diversification 1",
 "uid": "ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches"
 },
-"ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches": {
-"allday": false,
-"desc": "Status: Go for Launch\nProvider: Arianespace\nMission type: Earth Science",
-"end": "2026-12-23T01:06:00+00:00",
-"location": "Ariane Launch Area 4, Guiana Space Centre, French Guiana",
-"modified": "2026-12-21T23:17:36+00:00",
-"seq": 2,
-"start": "2026-12-23T00:36:00+00:00",
-"status": "",
-"summary": "🚀 Ariane 62 | Metop-SG B1",
-"uid": "ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches"
-},
 "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches": {
 "allday": false,
 "desc": "Status: To Be Confirmed\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",
@@ -4822,18 +4822,6 @@
 "summary": "🚀 Starship | Starlink Group 31-3 (Starship Flight 16)",
 "uid": "ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches"
 },
-"ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches": {
-"allday": false,
-"desc": "Status: To Be Confirmed\nProvider: Avio S.p.A\nMission type: Earth Science",
-"end": "2026-12-26T10:14:25+00:00",
-"location": "Ariane Launch Area 1 (ELV), Guiana Space Centre, French Guiana",
-"modified": "2026-12-21T23:17:36+00:00",
-"seq": 1,
-"start": "2026-12-26T09:44:25+00:00",
-"status": "",
-"summary": "🚀 Vega-C | IRIDE 1",
-"uid": "ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches"
-},
 "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
@@ -4857,18 +4845,6 @@
 "status": "",
 "summary": "🚀 Epsilon S | Demo Flight",
 "uid": "ll2-cb0c27fd-496c-4f74-aa04-9c0e5af33e3c@rocket-launches"
-},
-"ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: ExPace\nMission type: Navigation",
-"end": "2026-12-21T19:07:00+00:00",
-"location": "Launch Area 95A, Jiuquan Satellite Launch Center, People's Republic of China",
-"modified": "2026-12-21T23:17:36+00:00",
-"seq": 1,
-"start": "2026-12-21T18:37:00+00:00",
-"status": "",
-"summary": "🚀 Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-"uid": "ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches"
 },
 "ll2-fa12ae06-9a43-447b-836b-977e5a3fdc97@rocket-launches": {
 "allday": false,

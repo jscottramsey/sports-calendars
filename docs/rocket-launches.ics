@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-ee7f3050-0123-4b3b-a7c7-514a9745f8fb@rocket-launches
-DTSTAMP:20261221T231736Z
-SEQUENCE:1
-DTSTART:20261221T183700Z
-DTEND:20261221T190700Z
-SUMMARY:🚀 Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02
-LOCATION:Launch Area 95A\, Jiuquan Satellite Launch Center\, People's Repub
- lic of China
-DESCRIPTION:Status: Launch Successful\nProvider: ExPace\nMission type: Navi
- gation
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-82873f6f-dc68-46bd-a3cb-456a3871ed27@rocket-launches
 DTSTAMP:20261222T042137Z
 SEQUENCE:5
@@ -30,18 +17,6 @@ SUMMARY:🚀 Starship | Starlink Group 31-3 (Starship Flight 16)
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:Status: Launch in Flight\nProvider: SpaceX\nMission type: Commu
  nications
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ll2-22e117bf-041c-49d5-9d09-7b180036e143@rocket-launches
-DTSTAMP:20261221T231736Z
-SEQUENCE:2
-DTSTART:20261223T003600Z
-DTEND:20261223T010600Z
-SUMMARY:🚀 Ariane 62 | Metop-SG B1
-LOCATION:Ariane Launch Area 4\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: Go for Launch\nProvider: Arianespace\nMission type: Ear
- th Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -92,18 +67,6 @@ SUMMARY:🚀 Electron | BlackSky Gen-3 7
 LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
  Zealand
 DESCRIPTION:Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Ea
- rth Science
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
-DTSTAMP:20261221T231736Z
-SEQUENCE:1
-DTSTART:20261226T094425Z
-DTEND:20261226T101425Z
-SUMMARY:🚀 Vega-C | IRIDE 1
-LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: To Be Confirmed\nProvider: Avio S.p.A\nMission type: Ea
  rth Science
 TRANSP:TRANSPARENT
 END:VEVENT

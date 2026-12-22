@@ -349,5 +349,14 @@
   "event": "🚀 Smart Dragon 3 | Geely Constellation Group 07?",
   "was": "Sat Dec 26, 2026 6:00 PM CT",
   "now": "Sat Dec 26, 2026 6:50 PM CT"
+ },
+ {
+  "detected": "2026-12-22T19:40:11+00:00",
+  "feed": "chiefs",
+  "calendar": "Kansas City Chiefs",
+  "type": "moved",
+  "event": "🏈 Kansas City Chiefs at Los Angeles Chargers",
+  "was": "Sun Jan 3, 2027 (time TBD)",
+  "now": "Sat Jan 2, 2027 7:00 PM CT"
  }
 ]
