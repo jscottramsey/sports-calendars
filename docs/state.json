@@ -4729,11 +4729,11 @@
 "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches": {
 "allday": false,
 "desc": "Status: To Be Confirmed\nProvider: China Aerospace Science and Technology Corporation\nMission type: Communications",
-"end": "2026-12-28T20:30:00+00:00",
+"end": "2027-01-16T14:30:00+00:00",
 "location": "Commercial LC-2, Wenchang Space Launch Site, People's Republic of China",
-"modified": "2026-12-17T20:50:06+00:00",
-"seq": 0,
-"start": "2026-12-28T20:00:00+00:00",
+"modified": "2026-12-23T20:15:46+00:00",
+"seq": 1,
+"start": "2027-01-16T14:00:00+00:00",
 "status": "",
 "summary": "🚀 Long March 12 | SatNet LEO Group TBD?",
 "uid": "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches"
@@ -4741,11 +4741,11 @@
 "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-23T20:32:00+00:00",
+"end": "2026-12-23T23:19:25+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-20T20:20:07+00:00",
-"seq": 3,
-"start": "2026-12-23T20:02:00+00:00",
+"modified": "2026-12-23T20:15:46+00:00",
+"seq": 4,
+"start": "2026-12-23T22:49:25+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
 "uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
@@ -4788,12 +4788,12 @@
 },
 "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches": {
 "allday": false,
-"desc": "Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Earth Science",
-"end": "2026-12-26T05:45:00+00:00",
+"desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Earth Science",
+"end": "2026-12-26T13:15:00+00:00",
 "location": "Unknown Pad, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-22T04:21:37+00:00",
-"seq": 0,
-"start": "2026-12-26T05:15:00+00:00",
+"modified": "2026-12-23T20:15:46+00:00",
+"seq": 1,
+"start": "2026-12-26T12:45:00+00:00",
 "status": "",
 "summary": "🚀 Electron | BlackSky Gen-3 7",
 "uid": "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches"
@@ -4809,6 +4809,18 @@
 "status": "",
 "summary": "🚀 KAIROS | JSDF SDA Demonstration satellite",
 "uid": "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches"
+},
+"ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches": {
+"allday": false,
+"desc": "Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Earth Science",
+"end": "2026-12-28T10:14:25+00:00",
+"location": "Ariane Launch Area 1 (ELV), Guiana Space Centre, French Guiana",
+"modified": "2026-12-23T20:15:46+00:00",
+"seq": 0,
+"start": "2026-12-28T09:44:25+00:00",
+"status": "",
+"summary": "🚀 Vega-C | IRIDE 1",
+"uid": "ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches"
 },
 "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches": {
 "allday": false,

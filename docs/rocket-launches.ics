@@ -22,10 +22,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
-DTSTAMP:20261220T202007Z
-SEQUENCE:3
-DTSTART:20261223T200200Z
-DTEND:20261223T203200Z
+DTSTAMP:20261223T201546Z
+SEQUENCE:4
+DTSTART:20261223T224925Z
+DTEND:20261223T231925Z
 SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
@@ -46,19 +46,6 @@ DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
-DTSTAMP:20261222T042137Z
-SEQUENCE:0
-DTSTART:20261226T051500Z
-DTEND:20261226T054500Z
-SUMMARY:🚀 Electron | BlackSky Gen-3 7
-LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
- Zealand
-DESCRIPTION:Status: To Be Confirmed\nProvider: Rocket Lab\nMission type: Ea
- rth Science
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches
 DTSTAMP:20261219T133804Z
 SEQUENCE:1
@@ -69,6 +56,19 @@ LOCATION:Launch Area 94 (SLS-2 / 603)\, Jiuquan Satellite Launch Center\, P
  eople's Republic of China
 DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
  chnology Corporation\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
+DTSTAMP:20261223T201546Z
+SEQUENCE:1
+DTSTART:20261226T124500Z
+DTEND:20261226T131500Z
+SUMMARY:🚀 Electron | BlackSky Gen-3 7
+LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
+ Zealand
+DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Eart
+ h Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -96,16 +96,15 @@ DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Governme
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches
-DTSTAMP:20261217T205006Z
+UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
+DTSTAMP:20261223T201546Z
 SEQUENCE:0
-DTSTART:20261228T200000Z
-DTEND:20261228T203000Z
-SUMMARY:🚀 Long March 12 | SatNet LEO Group TBD?
-LOCATION:Commercial LC-2\, Wenchang Space Launch Site\, People's Republic o
- f China
-DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
- Technology Corporation\nMission type: Communications
+DTSTART:20261228T094425Z
+DTEND:20261228T101425Z
+SUMMARY:🚀 Vega-C | IRIDE 1
+LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
+DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
+ h Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -142,6 +141,19 @@ SUMMARY:🚀 H3-30 | IGS Optical Time Diversification 1
 LOCATION:Yoshinobu Launch Complex LP-2\, Tanegashima Space Center\, Japan
 DESCRIPTION:Status: Go for Launch\nProvider: Mitsubishi Heavy Industries\nM
  ission type: Government/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches
+DTSTAMP:20261223T201546Z
+SEQUENCE:1
+DTSTART:20270116T140000Z
+DTEND:20270116T143000Z
+SUMMARY:🚀 Long March 12 | SatNet LEO Group TBD?
+LOCATION:Commercial LC-2\, Wenchang Space Launch Site\, People's Republic o
+ f China
+DESCRIPTION:Status: To Be Confirmed\nProvider: China Aerospace Science and 
+ Technology Corporation\nMission type: Communications
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
