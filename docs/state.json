@@ -4776,12 +4776,12 @@
 },
 "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Technology",
-"end": "2026-12-23T05:15:00+00:00",
+"desc": "Status: Launch in Flight\nProvider: Rocket Lab\nMission type: Technology",
+"end": "2026-12-23T05:46:00+00:00",
 "location": "Rocket Lab Launch Complex 1B, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-22T23:58:27+00:00",
-"seq": 2,
-"start": "2026-12-23T04:45:00+00:00",
+"modified": "2026-12-23T06:37:17+00:00",
+"seq": 3,
+"start": "2026-12-23T05:16:00+00:00",
 "status": "",
 "summary": "🚀 Electron | LOX'd & Loaded (LOXSAT 1)",
 "uid": "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches"
