@@ -21,18 +21,6 @@ DESCRIPTION:Status: Launch Successful\nProvider: Rocket Lab\nMission type:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
-DTSTAMP:20261223T201546Z
-SEQUENCE:4
-DTSTART:20261223T224925Z
-DTEND:20261223T231925Z
-SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
- ations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches
 DTSTAMP:20261217T205006Z
 SEQUENCE:0
@@ -43,6 +31,18 @@ LOCATION:Launch Complex 3 (LC-3/LA-1)\, Xichang Satellite Launch Center\, P
  eople's Republic of China
 DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
  chnology Corporation\nMission type: Unknown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
+DTSTAMP:20261224T005549Z
+SEQUENCE:5
+DTSTART:20261224T194700Z
+DTEND:20261224T201700Z
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

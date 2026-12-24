@@ -394,5 +394,14 @@
   "event": "🚀 Long March 12 | SatNet LEO Group TBD?",
   "was": "Mon Dec 28, 2026 2:00 PM CT",
   "now": "Sat Jan 16, 2027 8:00 AM CT"
+ },
+ {
+  "detected": "2026-12-24T00:55:49+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
+  "was": "Wed Dec 23, 2026 4:49 PM CT",
+  "now": "Thu Dec 24, 2026 1:47 PM CT"
  }
 ]
