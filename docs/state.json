@@ -4681,11 +4681,11 @@
 "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-28T02:18:00+00:00",
+"end": "2026-12-30T01:50:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-18T22:28:48+00:00",
-"seq": 1,
-"start": "2026-12-28T01:48:00+00:00",
+"modified": "2026-12-24T21:38:44+00:00",
+"seq": 2,
+"start": "2026-12-30T01:20:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-494",
 "uid": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches"
@@ -4750,26 +4750,14 @@
 "summary": "🚀 Long March 4B | Unknown Payload",
 "uid": "ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches"
 },
-"ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches": {
-"allday": false,
-"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2027-01-03T09:20:00+00:00",
-"location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-18T18:27:02+00:00",
-"seq": 0,
-"start": "2027-01-03T08:50:00+00:00",
-"status": "",
-"summary": "🚀 Falcon 9 Block 5 | NROL-195",
-"uid": "ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches"
-},
 "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: Rocket Lab\nMission type: Earth Science",
-"end": "2026-12-26T13:15:00+00:00",
+"end": "2026-12-27T12:45:00+00:00",
 "location": "Unknown Pad, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-23T20:15:46+00:00",
-"seq": 1,
-"start": "2026-12-26T12:45:00+00:00",
+"modified": "2026-12-24T21:38:44+00:00",
+"seq": 2,
+"start": "2026-12-27T12:15:00+00:00",
 "status": "",
 "summary": "🚀 Electron | BlackSky Gen-3 7",
 "uid": "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches"
@@ -4801,11 +4789,11 @@
 "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-30T18:51:00+00:00",
+"end": "2027-01-02T18:08:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-20T20:20:07+00:00",
-"seq": 2,
-"start": "2026-12-30T18:21:00+00:00",
+"modified": "2026-12-24T21:38:44+00:00",
+"seq": 3,
+"start": "2027-01-02T17:38:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-19",
 "uid": "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches"

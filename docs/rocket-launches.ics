@@ -34,19 +34,6 @@ DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
-DTSTAMP:20261223T201546Z
-SEQUENCE:1
-DTSTART:20261226T124500Z
-DTEND:20261226T131500Z
-SUMMARY:🚀 Electron | BlackSky Gen-3 7
-LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
- Zealand
-DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Eart
- h Science
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
 DTSTAMP:20261224T075540Z
 SEQUENCE:6
@@ -71,15 +58,16 @@ DESCRIPTION:Status: Go for Launch\nProvider: China Rocket Co. Ltd.\nMission
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches
-DTSTAMP:20261218T222848Z
-SEQUENCE:1
-DTSTART:20261228T014800Z
-DTEND:20261228T021800Z
-SUMMARY:🚀 Falcon 9 Block 5 | USSF-494
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Governme
- nt/Top Secret
+UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
+DTSTAMP:20261224T213844Z
+SEQUENCE:2
+DTSTART:20261227T121500Z
+DTEND:20261227T124500Z
+SUMMARY:🚀 Electron | BlackSky Gen-3 7
+LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
+ Zealand
+DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Eart
+ h Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -95,27 +83,27 @@ DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
-DTSTAMP:20261220T202007Z
+UID:ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches
+DTSTAMP:20261224T213844Z
 SEQUENCE:2
-DTSTART:20261230T182100Z
-DTEND:20261230T185100Z
+DTSTART:20261230T012000Z
+DTEND:20261230T015000Z
+SUMMARY:🚀 Falcon 9 Block 5 | USSF-494
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Governme
+ nt/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches
+DTSTAMP:20261224T213844Z
+SEQUENCE:3
+DTSTART:20270102T173800Z
+DTEND:20270102T180800Z
 SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-19
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
  ations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches
-DTSTAMP:20261218T182702Z
-SEQUENCE:0
-DTSTART:20270103T085000Z
-DTEND:20270103T092000Z
-SUMMARY:🚀 Falcon 9 Block 5 | NROL-195
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nProvider: SpaceX\nMission type: Govern
- ment/Top Secret
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

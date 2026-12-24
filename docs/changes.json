@@ -412,5 +412,32 @@
   "event": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
   "was": "Thu Dec 24, 2026 1:47 PM CT",
   "now": "Sat Dec 26, 2026 1:18 PM CT"
+ },
+ {
+  "detected": "2026-12-24T21:38:44+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Electron | BlackSky Gen-3 7",
+  "was": "Sat Dec 26, 2026 6:45 AM CT",
+  "now": "Sun Dec 27, 2026 6:15 AM CT"
+ },
+ {
+  "detected": "2026-12-24T21:38:44+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | USSF-494",
+  "was": "Sun Dec 27, 2026 7:48 PM CT",
+  "now": "Tue Dec 29, 2026 7:20 PM CT"
+ },
+ {
+  "detected": "2026-12-24T21:38:44+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | Starlink Group 15-19",
+  "was": "Wed Dec 30, 2026 12:21 PM CT",
+  "now": "Sat Jan 2, 2027 11:38 AM CT"
  }
 ]
