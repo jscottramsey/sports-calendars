@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches
-DTSTAMP:20261223T142614Z
-SEQUENCE:4
-DTSTART:20261223T051600Z
-DTEND:20261223T054600Z
-SUMMARY:🚀 Electron | LOX'd & Loaded (LOXSAT 1)
-LOCATION:Rocket Lab Launch Complex 1B\, Rocket Lab Launch Complex 1\, Mahia
-  Peninsula\, New Zealand
-DESCRIPTION:Status: Launch Successful\nProvider: Rocket Lab\nMission type: 
- Technology
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches
 DTSTAMP:20261217T205006Z
 SEQUENCE:0
@@ -31,18 +18,6 @@ LOCATION:Launch Complex 3 (LC-3/LA-1)\, Xichang Satellite Launch Center\, P
  eople's Republic of China
 DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
  chnology Corporation\nMission type: Unknown
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
-DTSTAMP:20261224T005549Z
-SEQUENCE:5
-DTSTART:20261224T194700Z
-DTEND:20261224T201700Z
-SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
- ations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -69,6 +44,18 @@ LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New
  Zealand
 DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Eart
  h Science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
+DTSTAMP:20261224T075540Z
+SEQUENCE:6
+DTSTART:20261226T191800Z
+DTEND:20261226T194800Z
+SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
+ ations
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

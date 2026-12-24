@@ -403,5 +403,14 @@
   "event": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
   "was": "Wed Dec 23, 2026 4:49 PM CT",
   "now": "Thu Dec 24, 2026 1:47 PM CT"
+ },
+ {
+  "detected": "2026-12-24T07:55:40+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
+  "was": "Thu Dec 24, 2026 1:47 PM CT",
+  "now": "Sat Dec 26, 2026 1:18 PM CT"
  }
 ]

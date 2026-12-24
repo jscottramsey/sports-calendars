@@ -4100,18 +4100,6 @@
 "summary": "🌕 Full Moon",
 "uid": "full-moon-20280112@moon-astro"
 },
-"new-moon-20261109@moon-astro": {
-"allday": false,
-"desc": "",
-"end": "2026-11-09T07:02:00+00:00",
-"location": "",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-11-09T07:02:00+00:00",
-"status": "",
-"summary": "🌑 New Moon",
-"uid": "new-moon-20261109@moon-astro"
-},
 "new-moon-20261209@moon-astro": {
 "allday": false,
 "desc": "",
@@ -4741,11 +4729,11 @@
 "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-24T20:17:00+00:00",
+"end": "2026-12-26T19:48:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-24T00:55:49+00:00",
-"seq": 5,
-"start": "2026-12-24T19:47:00+00:00",
+"modified": "2026-12-24T07:55:40+00:00",
+"seq": 6,
+"start": "2026-12-26T19:18:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
 "uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
@@ -4773,18 +4761,6 @@
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | NROL-195",
 "uid": "ll2-56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@rocket-launches"
-},
-"ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: Rocket Lab\nMission type: Technology",
-"end": "2026-12-23T05:46:00+00:00",
-"location": "Rocket Lab Launch Complex 1B, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-23T14:26:14+00:00",
-"seq": 4,
-"start": "2026-12-23T05:16:00+00:00",
-"status": "",
-"summary": "🚀 Electron | LOX'd & Loaded (LOXSAT 1)",
-"uid": "ll2-599ba2df-7483-4b2f-a083-2b5ddc06e069@rocket-launches"
 },
 "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches": {
 "allday": false,
