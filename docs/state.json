@@ -4692,14 +4692,14 @@
 },
 "ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: China Aerospace Science and Technology Corporation\nMission type: Unknown",
-"end": "2026-12-24T14:55:00+00:00",
+"desc": "Status: Launch Successful\nProvider: China Aerospace Science and Technology Corporation\nMission type: Government/Top Secret",
+"end": "2026-12-24T14:57:00+00:00",
 "location": "Launch Complex 3 (LC-3/LA-1), Xichang Satellite Launch Center, People's Republic of China",
-"modified": "2026-12-17T20:50:06+00:00",
-"seq": 0,
-"start": "2026-12-24T14:25:00+00:00",
+"modified": "2026-12-24T15:57:29+00:00",
+"seq": 1,
+"start": "2026-12-24T14:27:00+00:00",
 "status": "",
-"summary": "🚀 Long March 2C | Unknown Payload",
+"summary": "🚀 Long March 2C | Yaogan 51-01 to 03",
 "uid": "ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches"
 },
 "ll2-21561fba-dc41-41b3-9d18-e13339fc3396@rocket-launches": {
