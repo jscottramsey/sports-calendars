@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-113d7d42-1e9d-4431-87a7-ccdf61580f4e@rocket-launches
-DTSTAMP:20261224T155729Z
-SEQUENCE:1
-DTSTART:20261224T142700Z
-DTEND:20261224T145700Z
-SUMMARY:🚀 Long March 2C | Yaogan 51-01 to 03
-LOCATION:Launch Complex 3 (LC-3/LA-1)\, Xichang Satellite Launch Center\, P
- eople's Republic of China
-DESCRIPTION:Status: Launch Successful\nProvider: China Aerospace Science an
- d Technology Corporation\nMission type: Government/Top Secret
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches
 DTSTAMP:20261219T133804Z
 SEQUENCE:1
