@@ -8,24 +8,36 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
+UID:ll2-82949491-5117-4e7c-8d48-10304d2868ca@rocket-launches
+DTSTAMP:20261226T155608Z
+SEQUENCE:0
+DTSTART:20261226T053000Z
+DTEND:20261226T060000Z
+SUMMARY:🚀 Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)
+LOCATION:43/4 (43R)\, Plesetsk Cosmodrome\, Russian Federation
+DESCRIPTION:Status: Launch Successful\nProvider: Russian Space Forces\nMiss
+ ion type: Government/Top Secret
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches
-DTSTAMP:20261219T133804Z
-SEQUENCE:1
+DTSTAMP:20261226T155608Z
+SEQUENCE:2
 DTSTART:20261226T114000Z
 DTEND:20261226T121000Z
-SUMMARY:🚀 Long March 4B | Unknown Payload
+SUMMARY:🚀 Long March 4B | Yaogan 56-04 to 09
 LOCATION:Launch Area 94 (SLS-2 / 603)\, Jiuquan Satellite Launch Center\, P
  eople's Republic of China
-DESCRIPTION:Status: Go for Launch\nProvider: China Aerospace Science and Te
- chnology Corporation\nMission type: Unknown
+DESCRIPTION:Status: Launch Successful\nProvider: China Aerospace Science an
+ d Technology Corporation\nMission type: Government/Top Secret
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
-DTSTAMP:20261225T221330Z
-SEQUENCE:7
-DTSTART:20261226T200000Z
-DTEND:20261226T203000Z
+DTSTAMP:20261226T155608Z
+SEQUENCE:8
+DTSTART:20261226T200745Z
+DTEND:20261226T203745Z
 SUMMARY:🚀 Falcon 9 Block 5 | Starlink Group 15-21
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Communic
