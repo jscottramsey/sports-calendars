@@ -8,19 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-517a5db1-26e7-499c-9b1b-67a81d88e7bd@rocket-launches
-DTSTAMP:20261226T155608Z
-SEQUENCE:2
-DTSTART:20261226T114000Z
-DTEND:20261226T121000Z
-SUMMARY:🚀 Long March 4B | Yaogan 56-04 to 09
-LOCATION:Launch Area 94 (SLS-2 / 603)\, Jiuquan Satellite Launch Center\, P
- eople's Republic of China
-DESCRIPTION:Status: Launch Successful\nProvider: China Aerospace Science an
- d Technology Corporation\nMission type: Government/Top Secret
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches
 DTSTAMP:20261227T000909Z
 SEQUENCE:10
@@ -46,15 +33,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
-DTSTAMP:20261224T213844Z
-SEQUENCE:2
-DTSTART:20261227T121500Z
-DTEND:20261227T124500Z
+DTSTAMP:20261227T140210Z
+SEQUENCE:3
+DTSTART:20261227T135600Z
+DTEND:20261227T142600Z
 SUMMARY:🚀 Electron | BlackSky Gen-3 7
 LOCATION:Unknown Pad\, Rocket Lab Launch Complex 1\, Mahia Peninsula\, New 
  Zealand
-DESCRIPTION:Status: Go for Launch\nProvider: Rocket Lab\nMission type: Eart
- h Science
+DESCRIPTION:Status: Launch in Flight\nProvider: Rocket Lab\nMission type: E
+ arth Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
