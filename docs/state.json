@@ -4762,18 +4762,6 @@
 "summary": "🚀 KAIROS | JSDF SDA Demonstration satellite",
 "uid": "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches"
 },
-"ll2-82949491-5117-4e7c-8d48-10304d2868ca@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: Russian Space Forces\nMission type: Government/Top Secret",
-"end": "2026-12-26T04:00:00+00:00",
-"location": "43/4 (43R), Plesetsk Cosmodrome, Russian Federation",
-"modified": "2026-12-27T00:09:09+00:00",
-"seq": 1,
-"start": "2026-12-26T03:30:00+00:00",
-"status": "",
-"summary": "🚀 Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-"uid": "ll2-82949491-5117-4e7c-8d48-10304d2868ca@rocket-launches"
-},
 "ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Earth Science",
@@ -4812,14 +4800,14 @@
 },
 "ll2-fa12ae06-9a43-447b-836b-977e5a3fdc97@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: China Rocket Co. Ltd.\nMission type: Communications",
-"end": "2026-12-27T01:20:00+00:00",
+"desc": "Status: Launch Successful\nProvider: China Rocket Co. Ltd.\nMission type: Communications",
+"end": "2026-12-27T01:21:00+00:00",
 "location": "Haiyang offshore launch location, Haiyang Oriental Spaceport",
-"modified": "2026-12-22T12:10:38+00:00",
-"seq": 1,
-"start": "2026-12-27T00:50:00+00:00",
+"modified": "2026-12-27T06:39:26+00:00",
+"seq": 2,
+"start": "2026-12-27T00:51:00+00:00",
 "status": "",
-"summary": "🚀 Smart Dragon 3 | Geely Constellation Group 07?",
+"summary": "🚀 Smart Dragon 3 | Geely Constellation Group 07",
 "uid": "ll2-fa12ae06-9a43-447b-836b-977e5a3fdc97@rocket-launches"
 }
 },
