@@ -4716,12 +4716,12 @@
 },
 "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
 "allday": false,
-"desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-26T22:43:09+00:00",
+"desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Communications",
+"end": "2026-12-26T22:58:02+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-26T20:30:25+00:00",
-"seq": 9,
-"start": "2026-12-26T22:13:09+00:00",
+"modified": "2026-12-27T00:09:09+00:00",
+"seq": 10,
+"start": "2026-12-26T22:28:02+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
 "uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
@@ -4765,13 +4765,13 @@
 "ll2-82949491-5117-4e7c-8d48-10304d2868ca@rocket-launches": {
 "allday": false,
 "desc": "Status: Launch Successful\nProvider: Russian Space Forces\nMission type: Government/Top Secret",
-"end": "2026-12-26T06:00:00+00:00",
+"end": "2026-12-26T04:00:00+00:00",
 "location": "43/4 (43R), Plesetsk Cosmodrome, Russian Federation",
-"modified": "2026-12-26T15:56:08+00:00",
-"seq": 0,
-"start": "2026-12-26T05:30:00+00:00",
+"modified": "2026-12-27T00:09:09+00:00",
+"seq": 1,
+"start": "2026-12-26T03:30:00+00:00",
 "status": "",
-"summary": "🚀 Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+"summary": "🚀 Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
 "uid": "ll2-82949491-5117-4e7c-8d48-10304d2868ca@rocket-launches"
 },
 "ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches": {
