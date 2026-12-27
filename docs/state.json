@@ -4714,18 +4714,6 @@
 "summary": "🚀 Long March 12 | SatNet LEO Group TBD?",
 "uid": "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches"
 },
-"ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: SpaceX\nMission type: Communications",
-"end": "2026-12-26T22:58:02+00:00",
-"location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-27T00:09:09+00:00",
-"seq": 10,
-"start": "2026-12-26T22:28:02+00:00",
-"status": "",
-"summary": "🚀 Falcon 9 Block 5 | Starlink Group 15-21",
-"uid": "ll2-3cdb9dee-b5cb-406c-bbd1-06a219930fb7@rocket-launches"
-},
 "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches": {
 "allday": false,
 "desc": "Status: Launch Successful\nProvider: Rocket Lab\nMission type: Earth Science",
