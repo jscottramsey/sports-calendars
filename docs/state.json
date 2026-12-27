@@ -4728,14 +4728,14 @@
 },
 "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches": {
 "allday": false,
-"desc": "Status: Launch in Flight\nProvider: Rocket Lab\nMission type: Earth Science",
+"desc": "Status: Launch Successful\nProvider: Rocket Lab\nMission type: Earth Science",
 "end": "2026-12-27T14:26:00+00:00",
-"location": "Unknown Pad, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-"modified": "2026-12-27T14:02:10+00:00",
-"seq": 3,
+"location": "Rocket Lab Launch Complex 1A, Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+"modified": "2026-12-27T19:12:36+00:00",
+"seq": 4,
 "start": "2026-12-27T13:56:00+00:00",
 "status": "",
-"summary": "🚀 Electron | BlackSky Gen-3 7",
+"summary": "🚀 Electron | The Fast And The Curious (BlackSky Gen-3 7)",
 "uid": "ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches"
 },
 "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches": {
