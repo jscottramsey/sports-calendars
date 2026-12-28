@@ -8,28 +8,15 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-5aa3575e-f3ff-48ec-969f-e7e4c669f866@rocket-launches
-DTSTAMP:20261227T191236Z
-SEQUENCE:4
-DTSTART:20261227T135600Z
-DTEND:20261227T142600Z
-SUMMARY:🚀 Electron | The Fast And The Curious (BlackSky Gen-3 7)
-LOCATION:Rocket Lab Launch Complex 1A\, Rocket Lab Launch Complex 1\, Mahia
-  Peninsula\, New Zealand
-DESCRIPTION:Status: Launch Successful\nProvider: Rocket Lab\nMission type: 
- Earth Science
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
-DTSTAMP:20261228T123252Z
-SEQUENCE:1
+DTSTAMP:20261228T230225Z
+SEQUENCE:2
 DTSTART:20261228T094425Z
 DTEND:20261228T101425Z
 SUMMARY:🚀 Vega-C | IRIDE 1
 LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: Launch in Flight\nProvider: Avio S.p.A\nMission type: E
- arth Science
+DESCRIPTION:Status: Launch Successful\nProvider: Avio S.p.A\nMission type: 
+ Earth Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
