@@ -22,14 +22,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
-DTSTAMP:20261223T201546Z
-SEQUENCE:0
+DTSTAMP:20261228T123252Z
+SEQUENCE:1
 DTSTART:20261228T094425Z
 DTEND:20261228T101425Z
 SUMMARY:🚀 Vega-C | IRIDE 1
 LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: Go for Launch\nProvider: Avio S.p.A\nMission type: Eart
- h Science
+DESCRIPTION:Status: Launch in Flight\nProvider: Avio S.p.A\nMission type: E
+ arth Science
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
