@@ -8,23 +8,11 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches
-DTSTAMP:20261228T230225Z
-SEQUENCE:2
-DTSTART:20261228T094425Z
-DTEND:20261228T101425Z
-SUMMARY:🚀 Vega-C | IRIDE 1
-LOCATION:Ariane Launch Area 1 (ELV)\, Guiana Space Centre\, French Guiana
-DESCRIPTION:Status: Launch Successful\nProvider: Avio S.p.A\nMission type: 
- Earth Science
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches
-DTSTAMP:20261224T213844Z
-SEQUENCE:2
-DTSTART:20261230T012000Z
-DTEND:20261230T015000Z
+DTSTAMP:20261229T140026Z
+SEQUENCE:3
+DTSTART:20261230T012811Z
+DTEND:20261230T015811Z
 SUMMARY:🚀 Falcon 9 Block 5 | USSF-494
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nProvider: SpaceX\nMission type: Governme
@@ -102,6 +90,18 @@ SUMMARY:🚀 Epsilon S | Demo Flight
 LOCATION:Mu Center\, Uchinoura Space Center\, Japan
 DESCRIPTION:Status: Go for Launch\nProvider: Japan Aerospace Exploration Ag
  ency\nMission type: Test Flight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ll2-2cbdca30-7ede-47c3-bc09-61edc815dfb8@rocket-launches
+DTSTAMP:20261229T140026Z
+SEQUENCE:0
+DTSTART:20270227T065000Z
+DTEND:20270227T072000Z
+SUMMARY:🚀 H3-22 | JSDF SDA satellite
+LOCATION:Yoshinobu Launch Complex LP-2\, Tanegashima Space Center\, Japan
+DESCRIPTION:Status: Go for Launch\nProvider: Mitsubishi Heavy Industries\nM
+ ission type: Government/Top Secret
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

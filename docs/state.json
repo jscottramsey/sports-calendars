@@ -4681,11 +4681,11 @@
 "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-30T01:50:00+00:00",
+"end": "2026-12-30T01:58:11+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-24T21:38:44+00:00",
-"seq": 2,
-"start": "2026-12-30T01:20:00+00:00",
+"modified": "2026-12-29T14:00:26+00:00",
+"seq": 3,
+"start": "2026-12-30T01:28:11+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-494",
 "uid": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches"
@@ -4714,6 +4714,18 @@
 "summary": "🚀 Long March 12 | SatNet LEO Group TBD?",
 "uid": "ll2-2827cda3-4066-4607-a3f5-2baac564cafd@rocket-launches"
 },
+"ll2-2cbdca30-7ede-47c3-bc09-61edc815dfb8@rocket-launches": {
+"allday": false,
+"desc": "Status: Go for Launch\nProvider: Mitsubishi Heavy Industries\nMission type: Government/Top Secret",
+"end": "2027-02-27T07:20:00+00:00",
+"location": "Yoshinobu Launch Complex LP-2, Tanegashima Space Center, Japan",
+"modified": "2026-12-29T14:00:26+00:00",
+"seq": 0,
+"start": "2027-02-27T06:50:00+00:00",
+"status": "",
+"summary": "🚀 H3-22 | JSDF SDA satellite",
+"uid": "ll2-2cbdca30-7ede-47c3-bc09-61edc815dfb8@rocket-launches"
+},
 "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: Space One\nMission type: Space Situational Awareness",
@@ -4725,18 +4737,6 @@
 "status": "",
 "summary": "🚀 KAIROS | JSDF SDA Demonstration satellite",
 "uid": "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches"
-},
-"ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches": {
-"allday": false,
-"desc": "Status: Launch Successful\nProvider: Avio S.p.A\nMission type: Earth Science",
-"end": "2026-12-28T10:14:25+00:00",
-"location": "Ariane Launch Area 1 (ELV), Guiana Space Centre, French Guiana",
-"modified": "2026-12-28T23:02:25+00:00",
-"seq": 2,
-"start": "2026-12-28T09:44:25+00:00",
-"status": "",
-"summary": "🚀 Vega-C | IRIDE 1",
-"uid": "ll2-912a8aee-8fc2-47b4-81a5-040fa0e0a36f@rocket-launches"
 },
 "ll2-935c53f8-218c-425f-9644-6d083e9aa2fc@rocket-launches": {
 "allday": false,
