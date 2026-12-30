@@ -3920,6 +3920,18 @@
 "summary": "🌓 First Quarter Moon",
 "uid": "first-quarter-moon-20280105@moon-astro"
 },
+"first-quarter-moon-20280203@moon-astro": {
+"allday": false,
+"desc": "",
+"end": "2028-02-03T19:10:00+00:00",
+"location": "",
+"modified": "2026-12-30T22:55:21+00:00",
+"seq": 0,
+"start": "2028-02-03T19:10:00+00:00",
+"status": "",
+"summary": "🌓 First Quarter Moon",
+"uid": "first-quarter-moon-20280203@moon-astro"
+},
 "full-moon-20261124@moon-astro": {
 "allday": false,
 "desc": "",
@@ -4681,11 +4693,11 @@
 "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2027-01-04T00:41:00+00:00",
+"end": "2027-01-08T23:32:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-30T02:17:20+00:00",
-"seq": 4,
-"start": "2027-01-04T00:11:00+00:00",
+"modified": "2026-12-30T22:55:21+00:00",
+"seq": 5,
+"start": "2027-01-08T23:02:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-494",
 "uid": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches"
@@ -4726,6 +4738,18 @@
 "summary": "🚀 H3-22 | JSDF SDA satellite",
 "uid": "ll2-2cbdca30-7ede-47c3-bc09-61edc815dfb8@rocket-launches"
 },
+"ll2-5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Government/Top Secret",
+"end": "2027-01-10T03:15:00+00:00",
+"location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
+"modified": "2026-12-30T22:55:21+00:00",
+"seq": 0,
+"start": "2027-01-10T02:45:00+00:00",
+"status": "",
+"summary": "🚀 Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+"uid": "ll2-5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb@rocket-launches"
+},
 "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: Space One\nMission type: Space Situational Awareness",
@@ -4737,6 +4761,18 @@
 "status": "",
 "summary": "🚀 KAIROS | JSDF SDA Demonstration satellite",
 "uid": "ll2-7149bbf6-bf27-4115-bb19-8c7c7b93fad9@rocket-launches"
+},
+"ll2-c277ebf9-3ce3-49d6-b212-2f350a2b89ee@rocket-launches": {
+"allday": false,
+"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Communications",
+"end": "2027-01-08T00:19:00+00:00",
+"location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA",
+"modified": "2026-12-30T22:55:21+00:00",
+"seq": 0,
+"start": "2027-01-07T23:49:00+00:00",
+"status": "",
+"summary": "🚀 Falcon 9 Block 5 | Amazon Leo (LF-05)",
+"uid": "ll2-c277ebf9-3ce3-49d6-b212-2f350a2b89ee@rocket-launches"
 },
 "ll2-cb0c27fd-496c-4f74-aa04-9c0e5af33e3c@rocket-launches": {
 "allday": false,

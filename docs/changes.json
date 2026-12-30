@@ -484,5 +484,14 @@
   "event": "🚀 Falcon 9 Block 5 | USSF-494",
   "was": "Tue Dec 29, 2026 7:28 PM CT",
   "now": "Sun Jan 3, 2027 6:11 PM CT"
+ },
+ {
+  "detected": "2026-12-30T22:55:21+00:00",
+  "feed": "rocket-launches",
+  "calendar": "Rocket Launches",
+  "type": "moved",
+  "event": "🚀 Falcon 9 Block 5 | USSF-494",
+  "was": "Sun Jan 3, 2027 6:11 PM CT",
+  "now": "Fri Jan 8, 2027 5:02 PM CT"
  }
 ]
