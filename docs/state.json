@@ -4681,11 +4681,11 @@
 "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches": {
 "allday": false,
 "desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Government/Top Secret",
-"end": "2026-12-30T01:58:11+00:00",
+"end": "2027-01-04T00:41:00+00:00",
 "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
-"modified": "2026-12-29T14:00:26+00:00",
-"seq": 3,
-"start": "2026-12-30T01:28:11+00:00",
+"modified": "2026-12-30T02:17:20+00:00",
+"seq": 4,
+"start": "2027-01-04T00:11:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | USSF-494",
 "uid": "ll2-0825dab9-0f0f-4855-818e-3e88038d5799@rocket-launches"
