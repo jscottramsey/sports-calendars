@@ -4764,12 +4764,12 @@
 },
 "ll2-c277ebf9-3ce3-49d6-b212-2f350a2b89ee@rocket-launches": {
 "allday": false,
-"desc": "Status: To Be Confirmed\nProvider: SpaceX\nMission type: Communications",
-"end": "2027-01-08T00:19:00+00:00",
+"desc": "Status: Go for Launch\nProvider: SpaceX\nMission type: Communications",
+"end": "2027-01-08T00:29:00+00:00",
 "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA",
-"modified": "2026-12-30T22:55:21+00:00",
-"seq": 0,
-"start": "2027-01-07T23:49:00+00:00",
+"modified": "2026-12-31T21:35:03+00:00",
+"seq": 1,
+"start": "2027-01-07T23:59:00+00:00",
 "status": "",
 "summary": "🚀 Falcon 9 Block 5 | Amazon Leo (LF-05)",
 "uid": "ll2-c277ebf9-3ce3-49d6-b212-2f350a2b89ee@rocket-launches"
