@@ -701,6 +701,18 @@ SUMMARY:🌑 New Moon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:shower-quadrantids-2028@moon-astro
+DTSTAMP:20270101T021349Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280105
+SUMMARY:☄️ Quadrantids meteor shower peak
+DESCRIPTION:Short\, sharp peak before dawn. Up to ~100/hr in a dark sky.\nP
+ eak is the night of Jan 3 into the next morning (approximate\; the exact p
+ eak shifts by up to a day each year).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:first-quarter-moon-20280105@moon-astro
 DTSTAMP:20261216T024958Z
 SEQUENCE:0

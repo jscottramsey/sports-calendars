@@ -4460,6 +4460,18 @@
 "summary": "☄️ Quadrantids meteor shower peak",
 "uid": "shower-quadrantids-2027@moon-astro"
 },
+"shower-quadrantids-2028@moon-astro": {
+"allday": true,
+"desc": "Short, sharp peak before dawn. Up to ~100/hr in a dark sky.\nPeak is the night of Jan 3 into the next morning (approximate; the exact peak shifts by up to a day each year).",
+"end": "2028-01-05",
+"location": "",
+"modified": "2027-01-01T02:13:49+00:00",
+"seq": 0,
+"start": "2028-01-03",
+"status": "",
+"summary": "☄️ Quadrantids meteor shower peak",
+"uid": "shower-quadrantids-2028@moon-astro"
+},
 "shower-southern-delta-aquariids-2027@moon-astro": {
 "allday": true,
 "desc": "Faint, steady shower. Best after midnight.\nPeak is the night of Jul 30 into the next morning (approximate; the exact peak shifts by up to a day each year).",
