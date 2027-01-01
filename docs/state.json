@@ -3740,18 +3740,6 @@
 }
 },
 "moon-astro": {
-"first-quarter-moon-20261117@moon-astro": {
-"allday": false,
-"desc": "",
-"end": "2026-11-17T11:47:00+00:00",
-"location": "",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-11-17T11:47:00+00:00",
-"status": "",
-"summary": "🌓 First Quarter Moon",
-"uid": "first-quarter-moon-20261117@moon-astro"
-},
 "first-quarter-moon-20261217@moon-astro": {
 "allday": false,
 "desc": "",
