@@ -1640,11 +1640,11 @@
 },
 "f7620b26d33e@arkansas-mbb": {
 "allday": false,
-"desc": "TV: ESPNU",
+"desc": "TV: ESPNEWS",
 "end": "2027-01-02T23:00:00+00:00",
 "location": "Bud Walton Arena",
-"modified": "2026-12-29T21:37:19+00:00",
-"seq": 1,
+"modified": "2027-01-02T00:16:31+00:00",
+"seq": 2,
 "start": "2027-01-02T21:00:00+00:00",
 "status": "",
 "summary": "🏀 Arkansas vs. Missouri",
@@ -4375,18 +4375,6 @@
 "status": "",
 "summary": "☄️ Geminids meteor shower peak",
 "uid": "shower-geminids-2027@moon-astro"
-},
-"shower-leonids-2026@moon-astro": {
-"allday": true,
-"desc": "Fast meteors, ~15/hr. Best after midnight.\nPeak is the night of Nov 17 into the next morning (approximate; the exact peak shifts by up to a day each year).",
-"end": "2026-11-19",
-"location": "",
-"modified": "2026-12-16T02:49:58+00:00",
-"seq": 0,
-"start": "2026-11-17",
-"status": "",
-"summary": "☄️ Leonids meteor shower peak",
-"uid": "shower-leonids-2026@moon-astro"
 },
 "shower-leonids-2027@moon-astro": {
 "allday": true,

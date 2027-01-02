@@ -8,18 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:shower-leonids-2026@moon-astro
-DTSTAMP:20261216T024958Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261119
-SUMMARY:☄️ Leonids meteor shower peak
-DESCRIPTION:Fast meteors\, ~15/hr. Best after midnight.\nPeak is the night 
- of Nov 17 into the next morning (approximate\; the exact peak shifts by up
-  to a day each year).
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:full-moon-20261124@moon-astro
 DTSTAMP:20261216T024958Z
 SEQUENCE:0
